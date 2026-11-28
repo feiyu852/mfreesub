@@ -5,37 +5,62 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01 - feiyu852
-  server: 149.22.87.240
-  port: 443
+  server: 104.105.136.111
+  port: 1080
   udp: true
   type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
+  cipher: chacha20-ietf-poly1305
+  password: 53dea5063dff45e4961fb9cba5d3f83a
 - name: 🇯🇵 日本 (Japan) 02 - feiyu852
-  server: 149.22.87.241
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: 🇯🇵 日本 (Japan) 03 - feiyu852
   server: 149.22.87.204
   port: 443
   udp: true
   type: ss
   cipher: aes-128-gcm
   password: shadowsocks
+- name: 🇯🇵 日本 (Japan) 03 - feiyu852
+  server: 149.22.87.241
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
 - name: 🇯🇵 日本 (Japan) 04 - feiyu852
-  server: 50.7.159.242
+  server: 149.22.87.240
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇯🇵 日本 (Japan) 05 - feiyu852
+  server: 47.91.16.50
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 06 - feiyu852
+  server: 43.130.234.128
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: Yuike2026cat
+  sni: 43-130-234-128.sslip.io
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 07 - feiyu852
+  server: 158.101.151.157
   port: 443
   udp: true
   type: vless
-  uuid: 8840fac2-5361-4cb6-b887-cd1b95092394
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  flow: xtls-rprx-vision
   tls: true
-  servername: jp.reddotcorp.org
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 05 - feiyu852
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 08 - feiyu852
   server: 198.13.53.39
   port: 443
   udp: true
@@ -52,7 +77,7 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 06 - feiyu852
+- name: 🇯🇵 日本 (Japan) 09 - feiyu852
   server: 149.28.29.156
   port: 443
   udp: true
@@ -69,34 +94,16 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 07 - feiyu852
-  server: 161.33.20.255
-  port: 8880
-  udp: true
-  type: vmess
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-- name: 🇯🇵 日本 (Japan) 08 - feiyu852
-  server: jp.777678.xyz
-  port: 43812
+- name: 🇯🇵 日本 (Japan) 10 - feiyu852
+  server: 8.211.175.236
+  port: 8443
   udp: true
   type: hysteria2
-  password: nDEKfD96Ue
-  sni: jp.777678.xyz
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  sni: 8.211.175.236
   skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 09 - feiyu852
-  server: 168.138.205.100
-  port: 53758
-  udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-- name: 🇯🇵 日本 (Japan) 10 - feiyu852
-  server: 104.17.50.227
+- name: 🇯🇵 日本 (Japan) 11 - feiyu852
+  server: 104.19.12.94
   port: 443
   udp: true
   type: vless
@@ -110,14 +117,6 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🇯🇵 日本 (Japan) 11 - feiyu852
-  server: 8.211.175.236
-  port: 8443
-  udp: true
-  type: hysteria2
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  sni: 8.211.175.236
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
