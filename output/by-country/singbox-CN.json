@@ -4,17 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 01 - feiyu852",
-      "server": "game.celvixo.ir",
-      "server_port": 2087,
-      "uuid": "a5e9a091-262a-48e6-0bc7-977622c228e9",
+      "type": "vmess",
+      "tag": "🇨🇳 CN 01 - feiyu852",
+      "server": "39.108.113.127",
+      "server_port": 10086,
+      "uuid": "ce4d0652-11f8-4531-9c59-98ceaef8fd86",
+      "security": "auto",
       "transport": {
         "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "cp.xelzano.ir"
-        }
+        "path": "/"
       }
     },
     {
@@ -22,14 +20,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 土耳其 (Turkey) 01 - feiyu852"
+        "🇨🇳 CN 01 - feiyu852"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 土耳其 (Turkey) 01 - feiyu852"
+        "🇨🇳 CN 01 - feiyu852"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
