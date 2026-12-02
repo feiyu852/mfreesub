@@ -5,68 +5,53 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - feiyu852
-  server: 202.146.222.174
-  port: 443
+  server: 27.124.5.86
+  port: 8388
   udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 202.146.222.174
-  skip-cert-verify: true
+  type: ss
+  cipher: 2022-blake3-aes-256-gcm
+  password: j4DddfVh3zON1s3Wfbmdn2WWhLCWAaOJyKqdeKvxh4A=
 - name: 🇭🇰 中国香港 (Hong Kong) 02 - feiyu852
-  server: 8.217.1.203
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
-    short-id: 0bf55f64
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - feiyu852
   server: 31.57.248.176
   port: 50160
   udp: true
   type: hysteria2
   password: b0917015b656b3dd2286b5633af0c5c1
-  sni: www.bing.com#馃嚟馃嚢|hk|@wxgqlfx|147
+  sni: www.bing.com%23%e9%a6%83%e5%9a%9f%e9%a6%83%e5%9a%a2%7chk%7c%40wxgqlfx%7c147
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 04 - feiyu852
-  server: vpn-hk-004.fastervpn.world
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - feiyu852
+  server: 202.146.222.174
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vpn-hk-004.fastervpn.world
+  sni: 'off'
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 05 - feiyu852
-  server: 919d571e-tpneo0-tu0ezx-1m7l4.hk3.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: bd515574-3b10-11ee-ac14-f23c9164ca5d
-  sni: 919d571e-tpneo0-tu0ezx-1m7l4.hk3.hyhuawei.com
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 06 - feiyu852
-  server: 91.199.84.134
-  port: 443
-  udp: true
-  type: vless
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  tls: true
-  servername: kuruish.org
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 07 - feiyu852
+- name: 🇭🇰 中国香港 (Hong Kong) 04 - feiyu852
   server: 202.146.222.29
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https://t.me/wangcai2üá
+  sni: "https://t.me/wangcai2ð\x9F\x87ð\x9F\x87"
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 08 - feiyu852
+- name: 🇭🇰 中国香港 (Hong Kong) 05 - feiyu852
+  server: da756a00-tlsio0-u1q5od-t6fv.hk3.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: af7ddbb2-3567-11ec-bd7c-f23c913c8d2b
+  sni: da756a00-tlsio0-u1q5od-t6fv.hk3.hyhuawei.com
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 06 - feiyu852
+  server: c39e9624-tmm5c0-twnp5a-ahsb.nw4.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 2e42c1ee-aaaa-11ec-bb74-f23c9164ca5d
+  sni: c39e9624-tmm5c0-twnp5a-ahsb.nw4.hyhuawei.com
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 07 - feiyu852
   server: 202.146.222.89
   port: 443
   udp: true
@@ -74,21 +59,14 @@ proxies:
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   sni: 202.146.222.89
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 09 - feiyu852
+- name: 🇭🇰 中国香港 (Hong Kong) 08 - feiyu852
   server: 213.176.92.148
   port: 40647
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-- name: 🇭🇰 中国香港 (Hong Kong) 10 - feiyu852
-  server: 27.124.5.86
-  port: 8388
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: j4DddfVh3zON1s3Wfbmdn2WWhLCWAaOJyKqdeKvxh4A=
-- name: 🇭🇰 中国香港 (Hong Kong) 11 - feiyu852
+- name: 🇭🇰 中国香港 (Hong Kong) 09 - feiyu852
   server: 152.32.254.68
   port: 5010
   udp: true
@@ -112,8 +90,6 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 07 - feiyu852
   - 🇭🇰 中国香港 (Hong Kong) 08 - feiyu852
   - 🇭🇰 中国香港 (Hong Kong) 09 - feiyu852
-  - 🇭🇰 中国香港 (Hong Kong) 10 - feiyu852
-  - 🇭🇰 中国香港 (Hong Kong) 11 - feiyu852
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -128,7 +104,5 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 07 - feiyu852
   - 🇭🇰 中国香港 (Hong Kong) 08 - feiyu852
   - 🇭🇰 中国香港 (Hong Kong) 09 - feiyu852
-  - 🇭🇰 中国香港 (Hong Kong) 10 - feiyu852
-  - 🇭🇰 中国香港 (Hong Kong) 11 - feiyu852
 rules:
 - MATCH,PROXIES

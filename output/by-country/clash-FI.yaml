@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - feiyu852
-  server: 85.155.226.232
-  port: 33
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: BHxDn8Z67zuaoQsjHqSAMQQs8Dz1CGqJ
-- name: 🇫🇮 芬兰 (Finland) 02 - feiyu852
   server: 77.90.161.15
   port: 443
   udp: true
@@ -20,11 +13,48 @@ proxies:
   tls: true
   servername: help-b8i3.saffronheath.org
   skip-cert-verify: false
-  client-fingerprint: ios
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
+- name: 🇫🇮 芬兰 (Finland) 02 - feiyu852
+  server: 83.143.112.79
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA
+    short-id: c9899c71959d69e4
+  servername: lesson10.schoolpizorbz.xyz
+  client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 03 - feiyu852
+  server: 45.144.234.157
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 45.144.234.157
+- name: 🇫🇮 芬兰 (Finland) 04 - feiyu852
+  server: 31.76.21.252
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: hkbj7k2VDqVjrwQLXhoWIgjUwGOKFJ9Y1gdCv2YGQik
+    short-id: 190004e1840538bf
+  servername: lesson5.schoolpizorbz.xyz
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 05 - feiyu852
   server: fi3.nucu4ka.space
   port: 4443
   udp: true
@@ -37,7 +67,7 @@ proxies:
     short-id: b6e0c5d0f2d5f45d
   servername: bobaibiba.site
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 04 - feiyu852
+- name: 🇫🇮 芬兰 (Finland) 06 - feiyu852
   server: 201.58.176.19
   port: 443
   udp: true
@@ -49,59 +79,21 @@ proxies:
     public-key: LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8
     short-id: 06df4d3e93672c24
   servername: lesson9.schoolpizorbz.xyz
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 05 - feiyu852
-  server: 31.76.21.252
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: hkbj7k2VDqVjrwQLXhoWIgjUwGOKFJ9Y1gdCv2YGQik
-    short-id: 190004e1840538bf
-  servername: lesson5.schoolpizorbz.xyz
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 06 - feiyu852
-  server: 2.27.122.255
-  port: 443
-  udp: true
-  type: vless
-  uuid: e307f400-d65e-4afd-bfe2-9a54deca5678
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Uig-31Ux76EreEvx8Ntb0BwS1TkUGbu0LcsQsiAH6wg
-    short-id: d52d3ecf49447c2a
-  servername: sun9-37.userapi.com
-  client-fingerprint: chrome
+  client-fingerprint: safari
 - name: 🇫🇮 芬兰 (Finland) 07 - feiyu852
-  server: 45.144.234.157
-  port: 14430
-  udp: true
-  type: vless
-  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 45.144.234.157
-- name: 🇫🇮 芬兰 (Finland) 08 - feiyu852
-  server: 83.143.112.79
+  server: 45.92.143.1
   port: 443
   udp: true
   type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
+  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
   tls: true
   reality-opts:
-    public-key: IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA
-    short-id: c9899c71959d69e4
-  servername: lesson10.schoolpizorbz.xyz
-  client-fingerprint: ios
-- name: 🇫🇮 芬兰 (Finland) 09 - feiyu852
-  server: 48.102.201.124
+    public-key: 22xmfHwHAOA-iwwNAu31Ok_hSsu_s4GQLXJknDo7WlQ
+    short-id: 057e3af4c6596d4b
+  servername: 6ff5f9t.fi7.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 08 - feiyu852
+  server: lesson11.schoolpizorbz.xyz
   port: 443
   udp: true
   type: vless
@@ -113,18 +105,6 @@ proxies:
     short-id: a16c828fc2b70207
   servername: lesson11.schoolpizorbz.xyz
   client-fingerprint: edge
-- name: 🇫🇮 芬兰 (Finland) 10 - feiyu852
-  server: leviko-fi7160.shopingggg.ir
-  port: 2053
-  udp: true
-  type: vless
-  uuid: 3e8e7ad0-ec18-474c-b17a-d225418218dc
-  tls: true
-  reality-opts:
-    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
-    short-id: c3c2decd9adc6231
-  servername: www.google.com
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -138,8 +118,6 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 06 - feiyu852
   - 🇫🇮 芬兰 (Finland) 07 - feiyu852
   - 🇫🇮 芬兰 (Finland) 08 - feiyu852
-  - 🇫🇮 芬兰 (Finland) 09 - feiyu852
-  - 🇫🇮 芬兰 (Finland) 10 - feiyu852
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -153,7 +131,5 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 06 - feiyu852
   - 🇫🇮 芬兰 (Finland) 07 - feiyu852
   - 🇫🇮 芬兰 (Finland) 08 - feiyu852
-  - 🇫🇮 芬兰 (Finland) 09 - feiyu852
-  - 🇫🇮 芬兰 (Finland) 10 - feiyu852
 rules:
 - MATCH,PROXIES
