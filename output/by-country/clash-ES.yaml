@@ -5,26 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - feiyu852
-  server: 83.147.18.3
-  port: 443
-  udp: true
-  type: vless
-  uuid: 9f61cdf4-810d-4052-bbc7-2da0c8e20104
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 3iVJAIGPx6JMlhlRmfpGrHkSmLpHJ4CPvBBH7KsFrFA
-    short-id: fd8cf7e1173f0edb
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇪🇸 西班牙 (Spain) 02 - feiyu852
   server: 108.181.121.170
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
-- name: 🇪🇸 西班牙 (Spain) 03 - feiyu852
+- name: 🇪🇸 西班牙 (Spain) 02 - feiyu852
   server: 212.227.235.66
   port: 2053
   udp: true
@@ -35,8 +22,8 @@ proxies:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
     short-id: 385366c80310403d
   servername: www.apple.com
-  client-fingerprint: safari
-- name: 🇪🇸 西班牙 (Spain) 04 - feiyu852
+  client-fingerprint: edge
+- name: 🇪🇸 西班牙 (Spain) 03 - feiyu852
   server: 196.242.3.9
   port: 443
   udp: true
@@ -47,7 +34,7 @@ proxies:
     public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
     short-id: 81aa48dc17a132ee
   servername: c12d96t.es7.h1clayd.click
-  client-fingerprint: ''
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -56,7 +43,6 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 01 - feiyu852
   - 🇪🇸 西班牙 (Spain) 02 - feiyu852
   - 🇪🇸 西班牙 (Spain) 03 - feiyu852
-  - 🇪🇸 西班牙 (Spain) 04 - feiyu852
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -65,6 +51,5 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 01 - feiyu852
   - 🇪🇸 西班牙 (Spain) 02 - feiyu852
   - 🇪🇸 西班牙 (Spain) 03 - feiyu852
-  - 🇪🇸 西班牙 (Spain) 04 - feiyu852
 rules:
 - MATCH,PROXIES
