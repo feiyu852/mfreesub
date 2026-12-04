@@ -13,14 +13,22 @@ proxies:
   sni: a7x2a06a22.boredgamings.xyz
   skip-cert-verify: false
 - name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - feiyu852
-  server: 0506ecc8-tpneo0-tubliy-1la7v.nw4.hyhuawei.com
+  server: 203.198.86.142
   port: 443
   udp: true
   type: hysteria2
-  password: 460749c2-bcef-11ee-89fc-f23c913c8d2b
-  sni: 0506ecc8-tpneo0-tubliy-1la7v.nw4.hyhuawei.com
+  password: aed1cc24-351d-11ef-ba52-f23c9164ca5d
+  sni: bbe93722-tpneo0-u6diit-1rfon.nw4.hyhuawei.com
   skip-cert-verify: false
-- name: 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - feiyu852
+- name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - feiyu852
+  server: 5641sdds.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 0324fbc29561
+  sni: images.ctfassets.net
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - feiyu852
   server: rtifgjdr.df6h451rh.xin
   port: 443
   udp: true
@@ -28,40 +36,13 @@ proxies:
   password: 2902c46c8493
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 🇹🇷 土耳其 (Turkey) 04 (移动家宽) - feiyu852
-  server: v2new.nimbaha9.ir
-  port: 8080
-  udp: true
-  type: vless
-  uuid: 89957791-e6ac-4c07-a2b2-ea0af997a433
-  network: ws
-  ws-opts:
-    path: /XDS45
-    headers:
-      Host: v2new.nimbaha9.ir
-- name: 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - feiyu852
-  server: 2aaf7d84-tpneo0-tw661e-1isea.hk3.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: d6abdbda-fe9d-11ec-bb74-f23c9164ca5d
-  sni: 2aaf7d84-tpneo0-tw661e-1isea.hk3.hyhuawei.com
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - feiyu852
-  server: ibsdsf.df6h451rh.xin
-  port: 443
-  udp: true
-  type: anytls
-  password: 2902c46c8493
-  sni: docs.microsoft.com
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 07 (家宽) - feiyu852
-  server: 5641sdds.df6h451rh.xin
+- name: 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - feiyu852
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
   port: 443
   udp: true
   type: anytls
   password: 0324fbc29561
-  sni: images.ctfassets.net
+  sni: px.ads.linkedin.com
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
@@ -70,11 +51,9 @@ proxy-groups:
   - AUTO
   - 🇺🇸 美国 (United States) 01 (家宽) - feiyu852
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - feiyu852
-  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - feiyu852
-  - 🇹🇷 土耳其 (Turkey) 04 (移动家宽) - feiyu852
-  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - feiyu852
-  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - feiyu852
-  - 🇭🇰 中国香港 (Hong Kong) 07 (家宽) - feiyu852
+  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - feiyu852
+  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - feiyu852
+  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - feiyu852
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -82,10 +61,8 @@ proxy-groups:
   proxies:
   - 🇺🇸 美国 (United States) 01 (家宽) - feiyu852
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - feiyu852
-  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - feiyu852
-  - 🇹🇷 土耳其 (Turkey) 04 (移动家宽) - feiyu852
-  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - feiyu852
-  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - feiyu852
-  - 🇭🇰 中国香港 (Hong Kong) 07 (家宽) - feiyu852
+  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - feiyu852
+  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - feiyu852
+  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - feiyu852
 rules:
 - MATCH,PROXIES
