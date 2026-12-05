@@ -5,27 +5,30 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - feiyu852
-  server: 103.246.219.152
+  server: sky1.tw.fastline0927.com
   port: 443
   udp: true
-  type: vless
-  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
-    short-id: 5524f861c3b5d537
-  servername: www.apple.com
-  client-fingerprint: chrome
+  type: hysteria2
+  password: YlijfGmWucFyK7CWFSvhzNw9
+  sni: sky1.tw.fastline0927.com
+  skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 02 - feiyu852
   server: 103.115.109.49
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%253a
+  sni: https%25253a
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 03 - feiyu852
+  server: vpn-tw-002.fastervpn.world
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: whatsapp.com
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 04 - feiyu852
   server: 156.245.236.104
   port: 59317
   udp: true
@@ -34,14 +37,6 @@ proxies:
   network: ws
   ws-opts:
     path: /adac6223
-- name: 🇹🇼 中国台湾 (Taiwan) 04 - feiyu852
-  server: vpn-tw-002.fastervpn.world
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vpn-tw-002.fastervpn.world\u0026insecure=1\u0026allowinsecure=1
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
