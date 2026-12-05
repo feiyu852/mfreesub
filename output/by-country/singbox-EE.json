@@ -5,23 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 01 - feiyu852",
-      "server": "195.123.213.28",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 01 - feiyu852",
+      "server": "2.27.243.120",
       "server_port": 443,
-      "uuid": "02fcc1a4-ee90-4970-8bbb-4ffaa8109d24",
-      "flow": "xtls-rprx-vision",
+      "uuid": "05b8bddf-ff28-4504-b12a-33df21f52319",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "germanyhetz.onlineblog.ir",
+        "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo",
-          "short_id": "5c256336e3b673fa"
+          "fingerprint": "firefox"
         }
+      },
+      "transport": {
+        "type": "httpupgrade",
+        "path": "/"
       }
     },
     {
@@ -29,14 +28,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇻 拉脱维亚 (Latvia) 01 - feiyu852"
+        "🇪🇪 爱沙尼亚 (Estonia) 01 - feiyu852"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇻 拉脱维亚 (Latvia) 01 - feiyu852"
+        "🇪🇪 爱沙尼亚 (Estonia) 01 - feiyu852"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

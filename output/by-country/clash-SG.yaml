@@ -5,48 +5,47 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇬 新加坡 (Singapore) 01 - feiyu852
-  server: 149.88.107.47
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 02 - feiyu852
-  server: 149.88.23.202
-  port: 18000
-  udp: true
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-- name: 🇸🇬 新加坡 (Singapore) 03 - feiyu852
-  server: 68.183.235.240
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 04 - feiyu852
   server: 128.199.172.224
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 02 - feiyu852
+  server: 68.183.227.236
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 03 - feiyu852
+  server: 149.88.106.73
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 新加坡 (Singapore) 04 - feiyu852
+  server: 149.88.107.47
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇬 新加坡 (Singapore) 05 - feiyu852
+  server: 68.183.235.240
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 06 - feiyu852
   server: 149.88.106.74
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 06 - feiyu852
-  server: 68.183.227.45
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
 - name: 🇸🇬 新加坡 (Singapore) 07 - feiyu852
   server: 149.88.23.207
   port: 18000
@@ -56,41 +55,29 @@ proxies:
   alterId: 0
   cipher: auto
 - name: 🇸🇬 新加坡 (Singapore) 08 - feiyu852
-  server: 68.183.227.236
-  port: 8080
+  server: 149.88.23.202
+  port: 18000
   udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
 - name: 🇸🇬 新加坡 (Singapore) 09 - feiyu852
-  server: 128.1.186.132
-  port: 8080
+  server: 149.88.107.74
+  port: 19999
   udp: true
   type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇬 新加坡 (Singapore) 10 - feiyu852
-  server: 47.84.226.221
-  port: 443
-  udp: true
-  type: vless
-  uuid: 49b91402-f8e3-4390-9d7b-b7eddc2684a4
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo
-    short-id: e1c483f9d4437d42
-  servername: www.samsung.com
-  client-fingerprint: random
-- name: 🇸🇬 新加坡 (Singapore) 11 - feiyu852
   server: 172.236.139.236
   port: 443
   udp: true
   type: hysteria2
-  password: f7d95364-607b-11ee-93af-f23c91369f2d
-  sni: 5ff2db5c-tpneo0-tv7zgh-1ijh5.sg7.hyhuawei.com
+  password: adbd0a82-3336-11ed-bd7c-f23c913c8d2b
+  sni: 37d6e9a8-tpneo0-truoje-1uni.sg7.hyhuawei.com
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 12 - feiyu852
+- name: 🇸🇬 新加坡 (Singapore) 11 - feiyu852
   server: 173.234.15.84
   port: 48994
   udp: true
@@ -98,25 +85,42 @@ proxies:
   password: Z5lvhmLqSc
   sni: 173.234.15.84
   skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 12 - feiyu852
+  server: 128.1.186.132
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
 - name: 🇸🇬 新加坡 (Singapore) 13 - feiyu852
-  server: 128.1.186.73
+  server: 68.183.227.4
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
 - name: 🇸🇬 新加坡 (Singapore) 14 - feiyu852
-  server: 149.88.107.51
-  port: 1270
+  server: 128.1.186.73
+  port: 8080
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
 - name: 🇸🇬 新加坡 (Singapore) 15 - feiyu852
+  server: 68.183.227.45
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 16 - feiyu852
+  server: 68.183.235.122
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 17 - feiyu852
   server: 206.206.78.36
   port: 443
   udp: true
@@ -128,40 +132,20 @@ proxies:
     public-key: UOLfRKeEoVxkp-APTF2OlvFkKSoiR2mWzUuhSWxcVmQ
     short-id: 133a3f10a1581047
   servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 16 - feiyu852
-  server: 140.245.51.48
-  port: 23508
-  udp: true
-  type: vless
-  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: b-X0WKbGUh4FDrCf5zMuKOyzPcrpZtkuA1F9JsQxyz4
-  servername: www.iij.ad.jp
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 17 - feiyu852
-  server: www.zoom.us
+  client-fingerprint: firefox
+- name: 🇸🇬 新加坡 (Singapore) 18 - feiyu852
+  server: 47.84.226.221
   port: 443
   udp: true
   type: vless
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  uuid: 49b91402-f8e3-4390-9d7b-b7eddc2684a4
+  flow: xtls-rprx-vision
   tls: true
-  servername: matrix.phonicsindia.mobi
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇸🇬 新加坡 (Singapore) 18 - feiyu852
-  server: 149.88.107.74
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  reality-opts:
+    public-key: gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo
+    short-id: e1c483f9d4437d42
+  servername: www.samsung.com
+  client-fingerprint: chrome
 - name: 🇸🇬 新加坡 (Singapore) 19 - feiyu852
   server: 45.32.126.249
   port: 443
@@ -176,6 +160,36 @@ proxies:
   servername: www.microsoft.com
   client-fingerprint: chrome
 - name: 🇸🇬 新加坡 (Singapore) 20 - feiyu852
+  server: 149.88.107.51
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 21 - feiyu852
+  server: 138.2.73.238
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: f87376e17da040ed04c9665ce8972930
+  sni: 138.2.73.238
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 22 - feiyu852
+  server: support.zoom.us
+  port: 80
+  udp: true
+  type: vless
+  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sg2.encryzon.com
+- name: 🇸🇬 新加坡 (Singapore) 23 - feiyu852
   server: 149.88.106.72
   port: 52014
   udp: true
@@ -187,18 +201,107 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 21 - feiyu852
-  server: support.zoom.us
-  port: 80
+  client-fingerprint: random
+- name: 🇸🇬 新加坡 (Singapore) 24 - feiyu852
+  server: 140.245.51.48
+  port: 23508
   udp: true
   type: vless
-  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
+  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: b-X0WKbGUh4FDrCf5zMuKOyzPcrpZtkuA1F9JsQxyz4
+  servername: www.iij.ad.jp
+  client-fingerprint: firefox
+- name: 🇸🇬 新加坡 (Singapore) 25 - feiyu852
+  server: sg-vm.5577472.xyz
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: sg-vm.5577472.xyz
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /vmess-argo
+    headers:
+      Host: sg-vm.5577472.xyz
+- name: 🇸🇬 新加坡 (Singapore) 26 - feiyu852
+  server: 84.22.150.39
+  port: 7443
+  udp: true
+  type: vless
+  uuid: 9d5cbb90-876b-448d-9874-27ab35bae6e7
+  tls: true
+  servername: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+- name: 🇸🇬 新加坡 (Singapore) 27 - feiyu852
+  server: 141.193.213.20
+  port: 8443
+  udp: true
+  type: vmess
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  skip-cert-verify: false
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: sg2.encryzon.com
+      Host: matrix.phonicsindia.mobi
+- name: 🇸🇬 新加坡 (Singapore) 28 - feiyu852
+  server: www.zoom.us
+  port: 443
+  udp: true
+  type: vless
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇸🇬 新加坡 (Singapore) 29 - feiyu852
+  server: cdn.plumstatic.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  tls: true
+  servername: cdn.plumstatic.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇸🇬 新加坡 (Singapore) 30 - feiyu852
+  server: cloudzy.tvbs747.eu.cc
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3efb8794-e226-4e87-a3df-0eddf5f5b17d
+  tls: true
+  servername: cloudzy.tvbs747.eu.cc
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: cloudzy.tvbs747.eu.cc
 proxy-groups:
 - name: PROXIES
   type: select
@@ -225,6 +328,15 @@ proxy-groups:
   - 🇸🇬 新加坡 (Singapore) 19 - feiyu852
   - 🇸🇬 新加坡 (Singapore) 20 - feiyu852
   - 🇸🇬 新加坡 (Singapore) 21 - feiyu852
+  - 🇸🇬 新加坡 (Singapore) 22 - feiyu852
+  - 🇸🇬 新加坡 (Singapore) 23 - feiyu852
+  - 🇸🇬 新加坡 (Singapore) 24 - feiyu852
+  - 🇸🇬 新加坡 (Singapore) 25 - feiyu852
+  - 🇸🇬 新加坡 (Singapore) 26 - feiyu852
+  - 🇸🇬 新加坡 (Singapore) 27 - feiyu852
+  - 🇸🇬 新加坡 (Singapore) 28 - feiyu852
+  - 🇸🇬 新加坡 (Singapore) 29 - feiyu852
+  - 🇸🇬 新加坡 (Singapore) 30 - feiyu852
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -251,5 +363,14 @@ proxy-groups:
   - 🇸🇬 新加坡 (Singapore) 19 - feiyu852
   - 🇸🇬 新加坡 (Singapore) 20 - feiyu852
   - 🇸🇬 新加坡 (Singapore) 21 - feiyu852
+  - 🇸🇬 新加坡 (Singapore) 22 - feiyu852
+  - 🇸🇬 新加坡 (Singapore) 23 - feiyu852
+  - 🇸🇬 新加坡 (Singapore) 24 - feiyu852
+  - 🇸🇬 新加坡 (Singapore) 25 - feiyu852
+  - 🇸🇬 新加坡 (Singapore) 26 - feiyu852
+  - 🇸🇬 新加坡 (Singapore) 27 - feiyu852
+  - 🇸🇬 新加坡 (Singapore) 28 - feiyu852
+  - 🇸🇬 新加坡 (Singapore) 29 - feiyu852
+  - 🇸🇬 新加坡 (Singapore) 30 - feiyu852
 rules:
 - MATCH,PROXIES
