@@ -4,16 +4,22 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇬🇧 英国 (United Kingdom) 01 - feiyu852",
-      "server": "185.176.206.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "57.129.131.200",
+      "server_port": 4443,
+      "uuid": "d300b913-0df9-47f9-a3eb-fec6bb879872"
+    },
+    {
+      "type": "vless",
+      "tag": "🇬🇧 英国 (United Kingdom) 02 - feiyu852",
+      "server": "104.194.145.26",
+      "server_port": 52856,
+      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇬🇧 英国 (United Kingdom) 02 - feiyu852",
+      "tag": "🇬🇧 英国 (United Kingdom) 03 - feiyu852",
       "server": "142.202.51.22",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -21,37 +27,23 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇬🇧 英国 (United Kingdom) 03 - feiyu852",
+      "tag": "🇬🇧 英国 (United Kingdom) 04 - feiyu852",
+      "server": "185.176.206.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇬🇧 英国 (United Kingdom) 05 - feiyu852",
       "server": "66.163.117.245",
       "server_port": 443,
       "method": "chacha20-ietf-poly1305",
       "password": "n87cM0Lv7Y3T"
     },
     {
-      "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 04 - feiyu852",
-      "server": "104.194.145.26",
-      "server_port": 52856,
-      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇬🇧 英国 (United Kingdom) 05 - feiyu852",
-      "server": "38.114.120.221",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vless",
       "tag": "🇬🇧 英国 (United Kingdom) 06 - feiyu852",
-      "server": "57.129.131.200",
-      "server_port": 4443,
-      "uuid": "d300b913-0df9-47f9-a3eb-fec6bb879872"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇬🇧 英国 (United Kingdom) 07 - feiyu852",
       "server": "94.156.250.148",
       "server_port": 7001,
       "method": "aes-256-gcm",
@@ -59,11 +51,10 @@
     },
     {
       "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 08 - feiyu852",
-      "server": "136.176.68.34",
-      "server_port": 443,
-      "uuid": "dbf3f074-3b18-43f3-b82a-debd8c879c69",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇬🇧 英国 (United Kingdom) 07 - feiyu852",
+      "server": "51.89.194.151",
+      "server_port": 2053,
+      "uuid": "7a321450-69a3-4fe5-b347-ad2169e5d284",
       "tls": {
         "enabled": true,
         "server_name": "www.apple.com",
@@ -73,10 +64,18 @@
         },
         "reality": {
           "enabled": true,
-          "public_key": "Jcm0TjP_kw-KmJoiG5EGyY5sQ9RGeqlX9Ajd3ZCnSAo",
-          "short_id": "a6040129ad7f4b74"
+          "public_key": "OZR8SI6JUFl7nNcJHJb9gMFs_l9so3FRoYVHGNE9MFA",
+          "short_id": "c36042c276917a43"
         }
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇬🇧 英国 (United Kingdom) 08 - feiyu852",
+      "server": "38.114.120.221",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
@@ -92,8 +91,20 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "hysteria2",
       "tag": "🇬🇧 英国 (United Kingdom) 10 - feiyu852",
+      "server": "128.254.186.38",
+      "server_port": 13337,
+      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
+      "tls": {
+        "enabled": true,
+        "server_name": "mother-earth.fyi",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇬🇧 英国 (United Kingdom) 11 - feiyu852",
       "server": "142.202.51.42",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -106,51 +117,28 @@
     },
     {
       "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 11 - feiyu852",
-      "server": "51.38.71.147",
-      "server_port": 8443,
-      "uuid": "c08f0056-7a6d-4931-813b-aaa3cdd00aed",
-      "tls": {
-        "enabled": true,
-        "server_name": "node-uk.connectsuite.org",
-        "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
       "tag": "🇬🇧 英国 (United Kingdom) 12 - feiyu852",
-      "server": "128.254.186.113",
-      "server_port": 13337,
-      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
+      "server": "136.176.68.34",
+      "server_port": 443,
+      "uuid": "dbf3f074-3b18-43f3-b82a-debd8c879c69",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "mother-earth.fyi",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 13 - feiyu852",
-      "server": "46.250.250.149",
-      "server_port": 2053,
-      "uuid": "e7109e79-7211-445a-a8e5-8a2c914bee9c",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE",
-          "short_id": "1ae3e2a180b2e0f8"
+          "public_key": "Jcm0TjP_kw-KmJoiG5EGyY5sQ9RGeqlX9Ajd3ZCnSAo",
+          "short_id": "a6040129ad7f4b74"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 14 - feiyu852",
+      "tag": "🇬🇧 英国 (United Kingdom) 13 - feiyu852",
       "server": "138.124.125.193",
       "server_port": 10444,
       "uuid": "e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4",
@@ -171,6 +159,18 @@
     },
     {
       "type": "vless",
+      "tag": "🇬🇧 英国 (United Kingdom) 14 - feiyu852",
+      "server": "51.38.71.147",
+      "server_port": 8443,
+      "uuid": "c08f0056-7a6d-4931-813b-aaa3cdd00aed",
+      "tls": {
+        "enabled": true,
+        "server_name": "node-uk.connectsuite.org",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇬🇧 英国 (United Kingdom) 15 - feiyu852",
       "server": "46.250.240.80",
       "server_port": 2053,
@@ -180,7 +180,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "safari"
         },
         "reality": {
           "enabled": true,
@@ -190,18 +190,46 @@
       }
     },
     {
-      "type": "trojan",
+      "type": "vless",
       "tag": "🇬🇧 英国 (United Kingdom) 16 - feiyu852",
-      "server": "159.194.246.98",
-      "server_port": 2095,
-      "password": "5GLNLmNZFM",
+      "server": "46.250.250.149",
+      "server_port": 2053,
+      "uuid": "e7109e79-7211-445a-a8e5-8a2c914bee9c",
       "tls": {
         "enabled": true,
-        "server_name": "159.194.246.98",
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE",
+          "short_id": "1ae3e2a180b2e0f8"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇬🇧 英国 (United Kingdom) 17 - feiyu852",
+      "server": "chatgpt.com",
+      "server_port": 443,
+      "uuid": "55b3fd10-3658-40a2-8951-ec90932d1d30",
+      "tls": {
+        "enabled": true,
+        "server_name": "sinavm2.soft10.ir",
         "insecure": false,
-        "alpn": [
-          "h2"
-        ]
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/SiNAVM-SiNAVM-SiNAVM-SiNAVM",
+        "headers": {
+          "Host": "sinavm2.soft10.ir"
+        }
       }
     },
     {
@@ -224,7 +252,8 @@
         "🇬🇧 英国 (United Kingdom) 13 - feiyu852",
         "🇬🇧 英国 (United Kingdom) 14 - feiyu852",
         "🇬🇧 英国 (United Kingdom) 15 - feiyu852",
-        "🇬🇧 英国 (United Kingdom) 16 - feiyu852"
+        "🇬🇧 英国 (United Kingdom) 16 - feiyu852",
+        "🇬🇧 英国 (United Kingdom) 17 - feiyu852"
       ]
     },
     {
@@ -246,7 +275,8 @@
         "🇬🇧 英国 (United Kingdom) 13 - feiyu852",
         "🇬🇧 英国 (United Kingdom) 14 - feiyu852",
         "🇬🇧 英国 (United Kingdom) 15 - feiyu852",
-        "🇬🇧 英国 (United Kingdom) 16 - feiyu852"
+        "🇬🇧 英国 (United Kingdom) 16 - feiyu852",
+        "🇬🇧 英国 (United Kingdom) 17 - feiyu852"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
