@@ -27,7 +27,7 @@
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
@@ -40,13 +40,13 @@
     },
     {
       "type": "anytls",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - feiyu852",
-      "server": "5641sdds.df6h451rh.xin",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - feiyu852",
+      "server": "mfjh645drfj1dr6j5.df6h451rh.xin",
       "server_port": 443,
       "password": "0324fbc29561",
       "tls": {
         "enabled": true,
-        "server_name": "images.ctfassets.net",
+        "server_name": "px.ads.linkedin.com",
         "insecure": true
       }
     },
@@ -57,7 +57,7 @@
         "auto",
         "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - feiyu852",
         "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - feiyu852",
-        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - feiyu852"
+        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - feiyu852"
       ]
     },
     {
@@ -66,7 +66,7 @@
       "outbounds": [
         "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - feiyu852",
         "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - feiyu852",
-        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - feiyu852"
+        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - feiyu852"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

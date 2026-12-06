@@ -21,12 +21,20 @@ proxies:
   tls: true
   servername: tw1.bbusxxxh.top
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: ws
   ws-opts:
     path: /images
     headers:
       Host: tw1.bbusxxxh.top
+- name: 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - feiyu852
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 0324fbc29561
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -34,6 +42,7 @@ proxy-groups:
   - AUTO
   - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - feiyu852
   - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - feiyu852
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - feiyu852
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -41,5 +50,6 @@ proxy-groups:
   proxies:
   - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - feiyu852
   - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - feiyu852
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - feiyu852
 rules:
 - MATCH,PROXIES
