@@ -5,30 +5,65 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01 - feiyu852
-  server: 193.108.116.98
+  server: 185.176.204.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 (Germany) 02 - feiyu852
+  server: 136.176.66.193
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: SWBJ2eOCrLJkAAA
+- name: 🇩🇪 德国 (Germany) 03 - feiyu852
+  server: 8.220.81.25
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇩🇪 德国 (Germany) 04 - feiyu852
+  server: 146.70.20.147
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇩🇪 德国 (Germany) 05 - feiyu852
   server: 159.195.207.238
   port: 49313
   udp: true
   type: vless
   uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-- name: 🇩🇪 德国 (Germany) 03 - feiyu852
-  server: 193.108.119.87
-  port: 1270
+- name: 🇩🇪 德国 (Germany) 06 - feiyu852
+  server: 172.104.240.130
+  port: 8080
   udp: true
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
   alterId: 0
   cipher: auto
+  network: ws
+  ws-opts:
+    path: /vmess
+    headers:
+      Host: vlesse.fsonwon.tech
+- name: 🇩🇪 德国 (Germany) 07 - feiyu852
+  server: 9.247.23.209
+  port: 443
+  udp: true
+  type: vless
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 04 - feiyu852
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: mother-earth.fyi
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 08 - feiyu852
   server: 193.108.117.61
   port: 1270
   udp: true
@@ -39,36 +74,78 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 05 - feiyu852
-  server: 45.86.158.205
+- name: 🇩🇪 德国 (Germany) 09 - feiyu852
+  server: 185.177.229.95
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 10 - feiyu852
+  server: 45.86.158.161
   port: 443
   udp: true
   type: vless
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
   tls: true
   reality-opts:
-    public-key: qZIL43kCkh-WichXervj5xEtf9lvA6b3h_QnEajANAg
-    short-id: c65dcdc7948e0259
-  servername: c624e4g.de22.hopnode.icu
-  client-fingerprint: firefox
+    public-key: zdSHdLFPJY5Q7VRu0oKW_EOF0vZdF5h1DwE1WuLvRng
+    short-id: b6bad1d8c4bb927c
+  servername: 3b7aa1g.de15.hopnode.icu
+  client-fingerprint: safari
   network: grpc
   grpc-opts:
-    grpc-service-name: 475640fa45ba
-- name: 🇩🇪 德国 (Germany) 06 - feiyu852
-  server: 146.70.20.147
-  port: 8080
+    grpc-service-name: 70cb2491eae5
+- name: 🇩🇪 德国 (Germany) 11 - feiyu852
+  server: 193.108.119.87
+  port: 1270
   udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇩🇪 德国 (Germany) 07 - feiyu852
-  server: 52.208.127.116
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 12 - feiyu852
+  server: 31.58.118.183
   port: 443
   udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-- name: 🇩🇪 德国 (Germany) 08 - feiyu852
+  type: hysteria2
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  sni: dc1.evilnet.lat
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 13 - feiyu852
+  server: 82.118.19.153
+  port: 443
+  udp: true
+  type: vless
+  uuid: adcaa148-7c66-4282-a81a-99ec8afa029d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE
+    short-id: 670ed9f350bd8ee0
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 14 - feiyu852
+  server: 179.254.148.55
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+    short-id: c47eebaddf019503
+  servername: ger4.nfnpx.online
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 15 - feiyu852
   server: 152.53.182.222
   port: 8443
   udp: true
@@ -81,29 +158,16 @@ proxies:
     short-id: 10e6b484e4ec
   servername: www.github.com
   client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 09 - feiyu852
-  server: 57.129.41.216
+- name: 🇩🇪 德国 (Germany) 16 - feiyu852
+  server: 91.107.169.224
   port: 80
   udp: true
-  type: vless
-  uuid: 7d74eae4-8a06-4306-a923-ad686f30bf26
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: OV-Germany1.09vpn.com
-- name: 🇩🇪 德国 (Germany) 10 - feiyu852
-  server: 185.177.229.95
-  port: 1270
-  udp: true
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
   alterId: 0
   cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 11 - feiyu852
+  network: httpupgrade
+- name: 🇩🇪 德国 (Germany) 17 - feiyu852
   server: de004.fjolskylduoryggisverndar.com
   port: 443
   udp: true
@@ -111,42 +175,54 @@ proxies:
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   sni: de004.fjolskylduoryggisverndar.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 12 - feiyu852
-  server: 146.103.42.165
-  port: 9543
+- name: 🇩🇪 德国 (Germany) 18 - feiyu852
+  server: 15.188.78.80
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+- name: 🇩🇪 德国 (Germany) 19 - feiyu852
+  server: 201.58.184.209
+  port: 443
+  udp: true
+  type: hysteria2
+  password: a297506d-7144-40dd-95a8-8f36294ca7ba
+  sni: de.alderfield.apruxdomain.xyz
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 20 - feiyu852
+  server: 89.150.40.253
+  port: 443
   udp: true
   type: vless
-  uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15
-  flow: xtls-rprx-vision
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   tls: true
   reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  servername: storage.yandexcloud.net
+    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+    short-id: 54a479e84023e8c0
+  servername: c2a3fcg.de27.hopnode.icu
   client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 13 - feiyu852
-  server: sclass-c2.catcat321.com
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7b9452553f64
+- name: 🇩🇪 德国 (Germany) 21 - feiyu852
+  server: 157.254.38.210
   port: 20003
   udp: true
   type: trojan
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   sni: hk.catxstar.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 14 - feiyu852
-  server: 47.254.148.169
-  port: 443
+- name: 🇩🇪 德国 (Germany) 22 - feiyu852
+  server: ov-germany1.09vpn.com
+  port: 80
   udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 (Germany) 15 - feiyu852
-  server: 47.254.149.216
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 (Germany) 16 - feiyu852
+  type: vless
+  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
+  network: ws
+  ws-opts:
+    path: /vless/
+- name: 🇩🇪 德国 (Germany) 23 - feiyu852
   server: 46.62.152.237
   port: 8009
   udp: true
@@ -156,14 +232,28 @@ proxies:
   servername: hy.cksurge.ir
   skip-cert-verify: false
   client-fingerprint: edge
-- name: 🇩🇪 德国 (Germany) 17 - feiyu852
-  server: 136.176.66.193
+- name: 🇩🇪 德国 (Germany) 24 - feiyu852
+  server: 138.201.189.65
+  port: 1080
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: tQEAA77-kx0ciqh-3lu_pIlD
+- name: 🇩🇪 德国 (Germany) 25 - feiyu852
+  server: 47.254.149.216
   port: 443
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: SWBJ2eOCrLJkAAA
-- name: 🇩🇪 德国 (Germany) 18 - feiyu852
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇩🇪 德国 (Germany) 26 - feiyu852
+  server: 178.162.254.38
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: 🇩🇪 德国 (Germany) 27 - feiyu852
   server: 191.217.215.228
   port: 2096
   udp: true
@@ -178,50 +268,33 @@ proxies:
     path: /cdn/v3/live
     headers:
       Host: st3b6e5.rumedia-cdn.com
-- name: 🇩🇪 德国 (Germany) 19 - feiyu852
-  server: 31.58.118.183
-  port: 443
-  udp: true
-  type: hysteria2
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  sni: dc1.evilnet.lat
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 20 - feiyu852
-  server: 216.106.187.137
-  port: 443
-  udp: true
-  type: vmess
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: avgobeat.org
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /linkvws
-    headers:
-      Host: avgobeat.org
-- name: 🇩🇪 德国 (Germany) 21 - feiyu852
-  server: 57.129.113.16
-  port: 8388
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: NcAXc0UZI6yQJE1p8QmOv8
-- name: 🇩🇪 德国 (Germany) 22 - feiyu852
-  server: 151.241.173.112
+- name: 🇩🇪 德国 (Germany) 28 - feiyu852
+  server: cloud-de01.dynv6.net
   port: 443
   udp: true
   type: vless
-  uuid: 1e938e70-de83-4ab3-94dd-7413e5341366
+  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: v5nETViDgQBMLUaX3SDx785goXpunHLMVTVQ-p-fTEk
-    short-id: 8a8fb1485bee7c6b
-  servername: www.apple.com
-  client-fingerprint: ''
+    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
+    short-id: 8f3c6e2a1b5d4f09
+  servername: tradingview.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 29 - feiyu852
+  server: 193.108.116.98
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 30 - feiyu852
+  server: 47.254.128.109
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -249,6 +322,14 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 20 - feiyu852
   - 🇩🇪 德国 (Germany) 21 - feiyu852
   - 🇩🇪 德国 (Germany) 22 - feiyu852
+  - 🇩🇪 德国 (Germany) 23 - feiyu852
+  - 🇩🇪 德国 (Germany) 24 - feiyu852
+  - 🇩🇪 德国 (Germany) 25 - feiyu852
+  - 🇩🇪 德国 (Germany) 26 - feiyu852
+  - 🇩🇪 德国 (Germany) 27 - feiyu852
+  - 🇩🇪 德国 (Germany) 28 - feiyu852
+  - 🇩🇪 德国 (Germany) 29 - feiyu852
+  - 🇩🇪 德国 (Germany) 30 - feiyu852
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -276,5 +357,13 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 20 - feiyu852
   - 🇩🇪 德国 (Germany) 21 - feiyu852
   - 🇩🇪 德国 (Germany) 22 - feiyu852
+  - 🇩🇪 德国 (Germany) 23 - feiyu852
+  - 🇩🇪 德国 (Germany) 24 - feiyu852
+  - 🇩🇪 德国 (Germany) 25 - feiyu852
+  - 🇩🇪 德国 (Germany) 26 - feiyu852
+  - 🇩🇪 德国 (Germany) 27 - feiyu852
+  - 🇩🇪 德国 (Germany) 28 - feiyu852
+  - 🇩🇪 德国 (Germany) 29 - feiyu852
+  - 🇩🇪 德国 (Germany) 30 - feiyu852
 rules:
 - MATCH,PROXIES
