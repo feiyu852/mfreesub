@@ -16,7 +16,7 @@ proxies:
     public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
     short-id: 29ec2393169cc890
   servername: betmenvpn.store
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇸🇨 塞舌尔 (Seychelles) 02 - feiyu852
   server: 45.145.56.45
   port: 443
@@ -30,18 +30,6 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇸🇨 塞舌尔 (Seychelles) 03 - feiyu852
-  server: 45.158.185.170
-  port: 443
-  udp: true
-  type: vless
-  uuid: d7ab345b-c269-4add-812d-d63d6a6642df
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM
-  servername: pl3.omgcloud.ru
-  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select
@@ -49,7 +37,6 @@ proxy-groups:
   - AUTO
   - 🇸🇨 塞舌尔 (Seychelles) 01 - feiyu852
   - 🇸🇨 塞舌尔 (Seychelles) 02 - feiyu852
-  - 🇸🇨 塞舌尔 (Seychelles) 03 - feiyu852
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -57,6 +44,5 @@ proxy-groups:
   proxies:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - feiyu852
   - 🇸🇨 塞舌尔 (Seychelles) 02 - feiyu852
-  - 🇸🇨 塞舌尔 (Seychelles) 03 - feiyu852
 rules:
 - MATCH,PROXIES
