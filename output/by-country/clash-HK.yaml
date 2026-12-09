@@ -5,6 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - feiyu852
+  server: 38.207.142.92
+  port: 3443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+- name: 🇭🇰 中国香港 (Hong Kong) 02 - feiyu852
+  server: 64.90.20.188
+  port: 8388
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-128-gcm
+  password: WmpsNv9xvciLOghDncxbkA==
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - feiyu852
   server: 0:0:0:0:0:ffff:8d0b:9561
   port: 666
   udp: true
@@ -15,39 +29,49 @@ proxies:
   network: ws
   ws-opts:
     path: /tg@rootface
-- name: 🇭🇰 中国香港 (Hong Kong) 02 - feiyu852
-  server: 202.146.222.54
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vpn-hk-004.fastervpn.world
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - feiyu852
-  server: 202.146.222.174
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%3a%2f%2ft.me%2foneclickvpnkeys
-  skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 04 - feiyu852
   server: 202.146.222.89
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%3a%2f%2ft.me%2fclashv8%f0%9f%87%a8%f0%9f%87%b3
+  sni: https://t.me/clashv8
   skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 05 - feiyu852
+  server: 202.146.222.174
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: t.me
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 06 - feiyu852
+  server: vpn-hk-004.fastervpn.world
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 07 - feiyu852
   server: 202.146.222.29
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%3a%2f%2ft.me%2fwangcai2%ef%bf%bd%ef%bf%bd%ef%bf%bd%ef%bf%bd
+  sni: https://t.me/wangcai2ⁿß«ⁿß
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 06 - feiyu852
+- name: 🇭🇰 中国香港 (Hong Kong) 08 - feiyu852
+  server: 154.64.249.76
+  port: 443
+  udp: true
+  type: vless
+  uuid: 906814df-0fa2-4c20-b061-d5c1a2131bdb
+  flow: xtls-rprx-vision
+  tls: true
+  servername: liangyan.top
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 09 - feiyu852
   server: 156.226.168.221
   port: 35193
   udp: true
@@ -60,7 +84,7 @@ proxies:
     short-id: e8daed2d
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 07 - feiyu852
+- name: 🇭🇰 中国香港 (Hong Kong) 10 - feiyu852
   server: 213.176.92.148
   port: 40647
   udp: true
@@ -79,6 +103,9 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 05 - feiyu852
   - 🇭🇰 中国香港 (Hong Kong) 06 - feiyu852
   - 🇭🇰 中国香港 (Hong Kong) 07 - feiyu852
+  - 🇭🇰 中国香港 (Hong Kong) 08 - feiyu852
+  - 🇭🇰 中国香港 (Hong Kong) 09 - feiyu852
+  - 🇭🇰 中国香港 (Hong Kong) 10 - feiyu852
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -91,5 +118,8 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 05 - feiyu852
   - 🇭🇰 中国香港 (Hong Kong) 06 - feiyu852
   - 🇭🇰 中国香港 (Hong Kong) 07 - feiyu852
+  - 🇭🇰 中国香港 (Hong Kong) 08 - feiyu852
+  - 🇭🇰 中国香港 (Hong Kong) 09 - feiyu852
+  - 🇭🇰 中国香港 (Hong Kong) 10 - feiyu852
 rules:
 - MATCH,PROXIES
