@@ -6,63 +6,25 @@
     {
       "type": "vless",
       "tag": "🇭🇰 中国香港 (Hong Kong) 01 - feiyu852",
-      "server": "8.210.92.38",
-      "server_port": 443,
-      "uuid": "4fc9dc3d-0d57-49e7-9bc0-e323165241bf",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.ebay.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA",
-          "short_id": "d78318845237d9a9"
-        }
-      }
+      "server": "156.226.168.118",
+      "server_port": 56045,
+      "uuid": "d482e657-ef11-45d1-8fc9-1533a26ae35a"
     },
     {
       "type": "hysteria2",
       "tag": "🇭🇰 中国香港 (Hong Kong) 02 - feiyu852",
-      "server": "202.146.222.89",
+      "server": "209.9.200.119",
       "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "password": "0b2e2d05-9ecb-4229-8f96-534bbf9d06bb",
       "tls": {
         "enabled": true,
-        "server_name": "https://t.me/clashv8",
+        "server_name": "209.9.200.119",
         "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 03 - feiyu852",
-      "server": "202.146.222.54",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-      "tls": {
-        "enabled": true,
-        "server_name": "vpn-hk-004.fastervpn.world",
-        "insecure": true
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 04 - feiyu852",
-      "server": "185.14.47.138",
-      "server_port": 443,
-      "password": "UX82473651",
-      "tls": {
-        "enabled": true,
-        "server_name": "peaceful-lamprey.otter826.click",
-        "insecure": false
       }
     },
     {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 05 - feiyu852",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 03 - feiyu852",
       "server": "156.226.168.221",
       "server_port": 35193,
       "uuid": "35cbae61-ee10-4cb9-abb8-4950b35e9851",
@@ -72,7 +34,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -82,8 +44,56 @@
       }
     },
     {
-      "type": "vless",
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 04 - feiyu852",
+      "server": "202.146.222.89",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "t.me",
+        "insecure": true
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 05 - feiyu852",
+      "server": "202.146.222.174",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "https%3a%2f%2ft.me%2fwangcai2%f0%9f%87%a8%f0%9f%87%b3",
+        "insecure": true
+      }
+    },
+    {
+      "type": "hysteria2",
       "tag": "🇭🇰 中国香港 (Hong Kong) 06 - feiyu852",
+      "server": "202.146.222.29",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "https://t.me/wangcai2üáüá",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 07 - feiyu852",
+      "server": "185.14.47.138",
+      "server_port": 443,
+      "password": "UX82473651",
+      "tls": {
+        "enabled": true,
+        "server_name": "peaceful-lamprey.otter826.click",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 08 - feiyu852",
       "server": "202.144.192.76",
       "server_port": 13779,
       "uuid": "928e6cce-8ced-4243-9a48-a6642edd09b0",
@@ -102,13 +112,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 07 - feiyu852",
-      "server": "154.36.144.92",
-      "server_port": 29935,
-      "uuid": "6f68a935-9741-4c8a-a776-7552b5c44382"
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -119,7 +122,8 @@
         "🇭🇰 中国香港 (Hong Kong) 04 - feiyu852",
         "🇭🇰 中国香港 (Hong Kong) 05 - feiyu852",
         "🇭🇰 中国香港 (Hong Kong) 06 - feiyu852",
-        "🇭🇰 中国香港 (Hong Kong) 07 - feiyu852"
+        "🇭🇰 中国香港 (Hong Kong) 07 - feiyu852",
+        "🇭🇰 中国香港 (Hong Kong) 08 - feiyu852"
       ]
     },
     {
@@ -132,7 +136,8 @@
         "🇭🇰 中国香港 (Hong Kong) 04 - feiyu852",
         "🇭🇰 中国香港 (Hong Kong) 05 - feiyu852",
         "🇭🇰 中国香港 (Hong Kong) 06 - feiyu852",
-        "🇭🇰 中国香港 (Hong Kong) 07 - feiyu852"
+        "🇭🇰 中国香港 (Hong Kong) 07 - feiyu852",
+        "🇭🇰 中国香港 (Hong Kong) 08 - feiyu852"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
