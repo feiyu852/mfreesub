@@ -6,25 +6,24 @@
     {
       "type": "vless",
       "tag": "🇨🇿 捷克 (Czech) 01 - feiyu852",
-      "server": "103.112.70.144",
-      "server_port": 34812,
-      "uuid": "77fe9ae4-4f51-407e-bfe5-26ea32988f98",
+      "server": "89.105.208.118",
+      "server_port": 2083,
+      "uuid": "34cc7dc4-021d-4dc1-852a-a432c4c01750",
       "tls": {
         "enabled": true,
-        "server_name": "cz2.jetstoreapp.ru",
+        "server_name": "onecloudstream.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU",
-          "short_id": "8643513c64b7f35e"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
-        "type": "grpc",
-        "service_name": "7acacc2cc9d3"
+        "type": "ws",
+        "path": "/vless-ws"
       }
     },
     {
@@ -52,12 +51,37 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇨🇿 捷克 (Czech) 03 - feiyu852",
+      "server": "187.52.45.179",
+      "server_port": 34812,
+      "uuid": "a449d403-11e5-4378-a215-b9b3c1c4e21d",
+      "tls": {
+        "enabled": true,
+        "server_name": "cz2.jetstoreapp.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU",
+          "short_id": "8643513c64b7f35e"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "7acacc2cc9d3"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇨🇿 捷克 (Czech) 01 - feiyu852",
-        "🇨🇿 捷克 (Czech) 02 - feiyu852"
+        "🇨🇿 捷克 (Czech) 02 - feiyu852",
+        "🇨🇿 捷克 (Czech) 03 - feiyu852"
       ]
     },
     {
@@ -65,7 +89,8 @@
       "tag": "auto",
       "outbounds": [
         "🇨🇿 捷克 (Czech) 01 - feiyu852",
-        "🇨🇿 捷克 (Czech) 02 - feiyu852"
+        "🇨🇿 捷克 (Czech) 02 - feiyu852",
+        "🇨🇿 捷克 (Czech) 03 - feiyu852"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
