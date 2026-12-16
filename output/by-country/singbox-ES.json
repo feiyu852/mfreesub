@@ -4,16 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 01 - feiyu852",
-      "server": "108.181.121.178",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "WSyL4XTwNsdv"
-    },
-    {
       "type": "vless",
-      "tag": "🇪🇸 西班牙 (Spain) 02 - feiyu852",
+      "tag": "🇪🇸 西班牙 (Spain) 01 - feiyu852",
       "server": "212.227.235.66",
       "server_port": 2053,
       "uuid": "06b21aa9-65fe-4896-b0b6-a72182e1ed8a",
@@ -33,7 +25,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 03 - feiyu852",
+      "tag": "🇪🇸 西班牙 (Spain) 02 - feiyu852",
       "server": "108.181.121.170",
       "server_port": 443,
       "method": "chacha20-ietf-poly1305",
@@ -45,8 +37,7 @@
       "outbounds": [
         "auto",
         "🇪🇸 西班牙 (Spain) 01 - feiyu852",
-        "🇪🇸 西班牙 (Spain) 02 - feiyu852",
-        "🇪🇸 西班牙 (Spain) 03 - feiyu852"
+        "🇪🇸 西班牙 (Spain) 02 - feiyu852"
       ]
     },
     {
@@ -54,8 +45,7 @@
       "tag": "auto",
       "outbounds": [
         "🇪🇸 西班牙 (Spain) 01 - feiyu852",
-        "🇪🇸 西班牙 (Spain) 02 - feiyu852",
-        "🇪🇸 西班牙 (Spain) 03 - feiyu852"
+        "🇪🇸 西班牙 (Spain) 02 - feiyu852"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

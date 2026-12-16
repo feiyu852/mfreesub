@@ -5,98 +5,130 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01 - feiyu852
-  server: 8.216.19.169
-  port: 5555
+  server: 163.8.44.9
+  port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
-  password: '123456'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇯🇵 日本 (Japan) 02 - feiyu852
-  server: 47.74.41.139
+  server: 47.91.16.50
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 03 - feiyu852
-  server: 8.216.8.0
+  server: 8.216.15.55
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 04 - feiyu852
-  server: 8.216.9.15
+  server: 8.216.9.190
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 05 - feiyu852
-  server: 8.209.198.176
+  server: 8.216.18.170
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 06 - feiyu852
-  server: 185.184.223.135
-  port: 443
+  server: 8.216.9.154
+  port: 5555
   udp: true
-  type: hysteria2
-  password: 9df5fd4683520f3ca1b87bf140efd3e3
-  sni: bing.com
-  skip-cert-verify: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
 - name: 🇯🇵 日本 (Japan) 07 - feiyu852
-  server: 103.137.215.121
-  port: 443
+  server: 8.216.8.185
+  port: 5555
   udp: true
-  type: vless
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: 9de0781494911ff3
-  servername: www.apple.com
-  client-fingerprint: safari
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
 - name: 🇯🇵 日本 (Japan) 08 - feiyu852
-  server: 161.33.20.255
-  port: 8880
+  server: 8.216.16.98
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 09 - feiyu852
+  server: 8.209.253.213
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 10 - feiyu852
+  server: 8.216.9.41
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 11 - feiyu852
+  server: 8.209.196.11
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 12 - feiyu852
+  server: 8.211.131.30
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 13 - feiyu852
+  server: 8.209.199.75
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 14 - feiyu852
+  server: 8.216.16.102
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 15 - feiyu852
+  server: 168.110.63.247
+  port: 8081
   udp: true
   type: vmess
-  uuid: e0856508-d693-450a-a099-455091dc4f25
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
   alterId: 0
   cipher: auto
   network: ws
   ws-opts:
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
-- name: 🇯🇵 日本 (Japan) 09 - feiyu852
-  server: 45.63.127.213
+    path: /vless
+    headers:
+      Host: 168.110.63.247
+- name: 🇯🇵 日本 (Japan) 16 - feiyu852
+  server: 116.206.93.33
   port: 443
   udp: true
   type: vless
-  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
-    short-id: b68f7194
-  servername: itunes.apple.com
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: 9b395e284c122848
+  servername: www.apple.com
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 10 - feiyu852
-  server: 129.225.181.46
-  port: 8443
-  udp: true
-  type: hysteria2
-  password: oracle_hy2_pass_2026
-  sni: bing.com%2cjp
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 11 - feiyu852
+- name: 🇯🇵 日本 (Japan) 17 - feiyu852
   server: 158.101.151.157
   port: 443
   udp: true
@@ -108,8 +140,50 @@ proxies:
     public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
     short-id: 684c7531e599dec0
   servername: www.microsoft.com
-  client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 12 - feiyu852
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 18 - feiyu852
+  server: logical-kodiak.otter826.click
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: logical-kodiak.otter826.click
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 19 - feiyu852
+  server: 161.33.20.255
+  port: 8880
+  udp: true
+  type: vmess
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: 161.33.20.255
+- name: 🇯🇵 日本 (Japan) 20 - feiyu852
+  server: 103.137.215.121
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: 9de0781494911ff3
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 21 - feiyu852
+  server: 129.225.181.46
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  sni: bing.com%252cjp
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 22 - feiyu852
   server: 38.207.136.179
   port: 443
   udp: true
@@ -121,40 +195,17 @@ proxies:
     public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
     short-id: e60808a5876b245d
   servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 13 - feiyu852
-  server: logical-kodiak.otter826.click
-  port: 443
-  udp: true
-  type: trojan
-  password: UX82473651
-  sni: logical-kodiak.otter826.click
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 14 - feiyu852
-  server: 139.162.91.137
+  client-fingerprint: safari
+- name: 🇯🇵 日本 (Japan) 23 - feiyu852
+  server: 172.105.197.24
   port: 443
   udp: true
   type: vless
-  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
   tls: true
   reality-opts:
-    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
-    short-id: 0c0c806b
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇯🇵 日本 (Japan) 15 - feiyu852
-  server: 139.162.91.235
-  port: 443
-  udp: true
-  type: vless
-  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
-  tls: true
-  reality-opts:
-    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
-    short-id: 04bc2d25
+    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
+    short-id: 772bef67
   servername: itunes.apple.com
   client-fingerprint: chrome
   network: ws
@@ -162,7 +213,7 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 16 - feiyu852
+- name: 🇯🇵 日本 (Japan) 24 - feiyu852
   server: 139.162.91.247
   port: 443
   udp: true
@@ -179,7 +230,75 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 17 - feiyu852
+- name: 🇯🇵 日本 (Japan) 25 - feiyu852
+  server: 139.162.91.235
+  port: 443
+  udp: true
+  type: vless
+  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
+  tls: true
+  reality-opts:
+    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
+    short-id: 04bc2d25
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 26 - feiyu852
+  server: 139.162.91.137
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  tls: true
+  reality-opts:
+    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
+    short-id: 0c0c806b
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 27 - feiyu852
+  server: 45.63.127.213
+  port: 443
+  udp: true
+  type: vless
+  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
+  tls: true
+  reality-opts:
+    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
+    short-id: b68f7194
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 28 - feiyu852
+  server: 45.76.100.165
+  port: 443
+  udp: true
+  type: vless
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+  tls: true
+  reality-opts:
+    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
+    short-id: 9dde1fdb
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 29 - feiyu852
   server: 139.162.91.209
   port: 443
   udp: true
@@ -196,54 +315,62 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 18 - feiyu852
-  server: oracle.fuxe-source.top
-  port: 443
+- name: 🇯🇵 日本 (Japan) 30 - feiyu852
+  server: 82.41.50.104
+  port: 20057
   udp: true
-  type: hysteria2
-  password: FuxeHy2_2026Pass
-  sni: oracle.fuxe-source.top
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 19 - feiyu852
-  server: 8.216.17.189
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 20 - feiyu852
-  server: jpa.123069.xyz
-  port: 53758
-  udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-- name: 🇯🇵 日本 (Japan) 21 - feiyu852
-  server: 168.110.63.247
-  port: 8081
+  type: vless
+  uuid: c597ad5d-e376-4681-9d5e-8210cdd0f59e
+  tls: true
+  reality-opts:
+    public-key: iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4
+    short-id: 46e3b75cd192562a
+  servername: aws.amazon.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 31 - feiyu852
+  server: 172.111.146.64
+  port: 80
   udp: true
   type: vmess
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
   alterId: 0
   cipher: auto
   network: ws
   ws-opts:
-    path: /vless
+    path: /vmess/
+- name: 🇯🇵 日本 (Japan) 32 - feiyu852
+  server: 172.111.146.64
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vmess/
     headers:
-      Host: 168.110.63.247
-- name: 🇯🇵 日本 (Japan) 22 - feiyu852
-  server: 116.206.93.33
+      Host: zoom.us
+- name: 🇯🇵 日本 (Japan) 33 - feiyu852
+  server: 84.247.155.196
   port: 443
   udp: true
-  type: vless
-  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
-    short-id: 9b395e284c122848
-  servername: www.apple.com
-  client-fingerprint: chrome
+  type: ss
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
+- name: 🇯🇵 日本 (Japan) 34 - feiyu852
+  server: 168.138.43.75
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: 168.138.43.75
 proxy-groups:
 - name: PROXIES
   type: select
@@ -271,6 +398,18 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 20 - feiyu852
   - 🇯🇵 日本 (Japan) 21 - feiyu852
   - 🇯🇵 日本 (Japan) 22 - feiyu852
+  - 🇯🇵 日本 (Japan) 23 - feiyu852
+  - 🇯🇵 日本 (Japan) 24 - feiyu852
+  - 🇯🇵 日本 (Japan) 25 - feiyu852
+  - 🇯🇵 日本 (Japan) 26 - feiyu852
+  - 🇯🇵 日本 (Japan) 27 - feiyu852
+  - 🇯🇵 日本 (Japan) 28 - feiyu852
+  - 🇯🇵 日本 (Japan) 29 - feiyu852
+  - 🇯🇵 日本 (Japan) 30 - feiyu852
+  - 🇯🇵 日本 (Japan) 31 - feiyu852
+  - 🇯🇵 日本 (Japan) 32 - feiyu852
+  - 🇯🇵 日本 (Japan) 33 - feiyu852
+  - 🇯🇵 日本 (Japan) 34 - feiyu852
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -298,5 +437,17 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 20 - feiyu852
   - 🇯🇵 日本 (Japan) 21 - feiyu852
   - 🇯🇵 日本 (Japan) 22 - feiyu852
+  - 🇯🇵 日本 (Japan) 23 - feiyu852
+  - 🇯🇵 日本 (Japan) 24 - feiyu852
+  - 🇯🇵 日本 (Japan) 25 - feiyu852
+  - 🇯🇵 日本 (Japan) 26 - feiyu852
+  - 🇯🇵 日本 (Japan) 27 - feiyu852
+  - 🇯🇵 日本 (Japan) 28 - feiyu852
+  - 🇯🇵 日本 (Japan) 29 - feiyu852
+  - 🇯🇵 日本 (Japan) 30 - feiyu852
+  - 🇯🇵 日本 (Japan) 31 - feiyu852
+  - 🇯🇵 日本 (Japan) 32 - feiyu852
+  - 🇯🇵 日本 (Japan) 33 - feiyu852
+  - 🇯🇵 日本 (Japan) 34 - feiyu852
 rules:
 - MATCH,PROXIES

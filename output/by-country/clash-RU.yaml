@@ -17,17 +17,26 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 86851c9f1da3ba07
+- name: 🇷🇺 俄罗斯 (Russia) 02 - feiyu852
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - feiyu852
+  - 🇷🇺 俄罗斯 (Russia) 02 - feiyu852
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - feiyu852
+  - 🇷🇺 俄罗斯 (Russia) 02 - feiyu852
 rules:
 - MATCH,PROXIES
