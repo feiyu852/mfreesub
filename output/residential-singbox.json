@@ -5,9 +5,9 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - feiyu852",
-      "server": "61.228.115.2",
-      "server_port": 8443,
+      "tag": "🇺🇸 美国 (United States) 01 (家宽) - feiyu852",
+      "server": "66.132.239.9",
+      "server_port": 1443,
       "uuid": "003be168-dcbe-4039-84c3-4af09cf9935e",
       "flow": "xtls-rprx-vision",
       "tls": {
@@ -19,8 +19,8 @@
         },
         "reality": {
           "enabled": true,
-          "public_key": "XCL389t6_Jiabw6hTUDYumXpL_pXlQyuFAb9STMBOnc",
-          "short_id": "ea132acc"
+          "public_key": "VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4",
+          "short_id": "c0056ef5"
         }
       }
     },
@@ -45,45 +45,22 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 04 (家宽) - feiyu852",
-      "server": "66.132.239.9",
-      "server_port": 1443,
-      "uuid": "003be168-dcbe-4039-84c3-4af09cf9935e",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "v1-dy.ixigua.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4",
-          "short_id": "c0056ef5"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - feiyu852",
+        "🇺🇸 美国 (United States) 01 (家宽) - feiyu852",
         "🇻🇳 越南 (Vietnam) 02 (家宽) - feiyu852",
-        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - feiyu852",
-        "🇺🇸 美国 (United States) 04 (家宽) - feiyu852"
+        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - feiyu852"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - feiyu852",
+        "🇺🇸 美国 (United States) 01 (家宽) - feiyu852",
         "🇻🇳 越南 (Vietnam) 02 (家宽) - feiyu852",
-        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - feiyu852",
-        "🇺🇸 美国 (United States) 04 (家宽) - feiyu852"
+        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - feiyu852"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
