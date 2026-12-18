@@ -19,13 +19,13 @@ proxies:
   uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   tls: true
   servername: pl2.omgcloud.ru
-  skip-cert-verify: false
-  client-fingerprint: chrome
+  skip-cert-verify: true
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: ''
 - name: 🇵🇱 波兰 (Poland) 03 - feiyu852
-  server: 178.95.224.6
+  server: 178.95.224.15
   port: 11371
   udp: true
   type: vmess
@@ -46,6 +46,17 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇵🇱 波兰 (Poland) 05 - feiyu852
+  server: 178.95.224.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -55,6 +66,7 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 02 - feiyu852
   - 🇵🇱 波兰 (Poland) 03 - feiyu852
   - 🇵🇱 波兰 (Poland) 04 - feiyu852
+  - 🇵🇱 波兰 (Poland) 05 - feiyu852
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -64,5 +76,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 02 - feiyu852
   - 🇵🇱 波兰 (Poland) 03 - feiyu852
   - 🇵🇱 波兰 (Poland) 04 - feiyu852
+  - 🇵🇱 波兰 (Poland) 05 - feiyu852
 rules:
 - MATCH,PROXIES
