@@ -5,62 +5,113 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01 - feiyu852
-  server: 64.204.147.63
+  server: 64.204.147.252
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 (Germany) 02 - feiyu852
-  server: 82.153.62.18
+  server: 64.204.147.135
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 (Germany) 03 - feiyu852
-  server: 82.153.62.54
+  server: 185.176.204.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 (Germany) 04 - feiyu852
+  server: 160.21.150.180
+  port: 2083
+  udp: true
+  type: vless
+  uuid: e3a869b9-b2cd-4070-a209-0e7ada53de9c
+  network: grpc
+  grpc-opts:
+    grpc-service-name: service-26a089e89452
+- name: 🇩🇪 德国 (Germany) 05 - feiyu852
   server: 82.153.62.154
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 05 - feiyu852
-  server: 151.242.31.108
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 (Germany) 06 - feiyu852
-  server: 64.204.147.189
+  server: 151.242.31.81
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 (Germany) 07 - feiyu852
-  server: 82.153.62.117
+  server: 217.216.246.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 (Germany) 08 - feiyu852
+  server: 91.219.23.181
+  port: 34011
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: DADe5wu9773K2MRAFuJ61C
+- name: 🇩🇪 德国 (Germany) 09 - feiyu852
+  server: 82.153.62.117
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 10 - feiyu852
+  server: 151.242.31.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 11 - feiyu852
+  server: 158.173.140.209
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 12 - feiyu852
+  server: 82.153.62.190
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 13 - feiyu852
+  server: 82.153.62.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 14 - feiyu852
+  server: 64.204.147.189
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 15 - feiyu852
   server: 193.108.118.102
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 09 - feiyu852
+- name: 🇩🇪 德国 (Germany) 16 - feiyu852
   server: 179.69.116.216
   port: 2083
   udp: true
@@ -69,57 +120,8 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: service-b8141146c0a9
-- name: 🇩🇪 德国 (Germany) 10 - feiyu852
-  server: 64.204.147.81
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 11 - feiyu852
-  server: 95.177.109.34
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 12 - feiyu852
-  server: 91.219.23.181
-  port: 34011
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: DADe5wu9773K2MRAFuJ61C
-- name: 🇩🇪 德国 (Germany) 13 - feiyu852
-  server: 64.204.147.135
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 14 - feiyu852
-  server: 151.242.31.81
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 15 - feiyu852
-  server: 79.127.141.103
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 16 - feiyu852
-  server: 217.216.246.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 (Germany) 17 - feiyu852
-  server: 79.127.141.106
+  server: 64.204.147.81
   port: 19999
   udp: true
   type: ss
@@ -133,169 +135,64 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 (Germany) 19 - feiyu852
-  server: 151.242.31.180
-  port: 19999
+  server: 178.105.180.142
+  port: 4443
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
+  alterId: 0
+  cipher: auto
 - name: 🇩🇪 德国 (Germany) 20 - feiyu852
-  server: 185.176.204.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 21 - feiyu852
-  server: 64.204.147.252
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 22 - feiyu852
-  server: 57.129.113.16
-  port: 8388
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: NcAXc0UZI6yQJE1p8QmOv8
-- name: 🇩🇪 德国 (Germany) 23 - feiyu852
-  server: 151.242.31.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 24 - feiyu852
-  server: 64.204.147.180
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 25 - feiyu852
-  server: 64.204.147.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇩🇪 德国 (Germany) 26 - feiyu852
-  server: 82.153.62.16
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 27 - feiyu852
   server: 217.216.243.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 28 - feiyu852
-  server: 151.242.31.69
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 29 - feiyu852
-  server: 82.153.62.190
+- name: 🇩🇪 德国 (Germany) 21 - feiyu852
+  server: 64.204.147.54
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 30 - feiyu852
-  server: 82.153.62.34
-  port: 52014
+- name: 🇩🇪 德国 (Germany) 22 - feiyu852
+  server: 82.153.62.54
+  port: 19999
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇩🇪 德国 (Germany) 31 - feiyu852
-  server: 64.204.147.249
-  port: 11371
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 23 - feiyu852
+  server: 79.127.141.103
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 32 - feiyu852
-  server: 64.204.147.151
-  port: 52014
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 24 - feiyu852
+  server: 57.129.113.16
+  port: 8388
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇩🇪 德国 (Germany) 33 - feiyu852
-  server: 45.129.242.56
-  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: NcAXc0UZI6yQJE1p8QmOv8
+- name: 🇩🇪 德国 (Germany) 25 - feiyu852
+  server: 82.153.62.9
+  port: 19999
   udp: true
-  type: vless
-  uuid: ebdfaf99-41d8-4e48-8196-d54510ffb556
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY
-    short-id: abcdef
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 34 - feiyu852
-  server: 216.106.187.170
-  port: 443
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 26 - feiyu852
+  server: 95.177.109.34
+  port: 19999
   udp: true
-  type: vless
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  tls: true
-  servername: kuruish.org
-  skip-cert-verify: true
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 35 - feiyu852
-  server: 160.21.150.180
-  port: 2083
-  udp: true
-  type: vless
-  uuid: e3a869b9-b2cd-4070-a209-0e7ada53de9c
-  network: grpc
-  grpc-opts:
-    grpc-service-name: service-26a089e89452
-- name: 🇩🇪 德国 (Germany) 36 - feiyu852
-  server: 64.204.147.242
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 27 - feiyu852
+  server: 64.204.147.215
   port: 1270
   udp: true
   type: vmess
@@ -305,7 +202,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 37 - feiyu852
+- name: 🇩🇪 德国 (Germany) 28 - feiyu852
   server: 82.153.62.25
   port: 52014
   udp: true
@@ -318,19 +215,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇩🇪 德国 (Germany) 38 - feiyu852
-  server: 141.147.61.235
-  port: 26261
-  udp: true
-  type: vless
-  uuid: 0a66dfee-7f0c-4a19-b2de-ba632facc32e
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: w-7Zi8h9ZuTV9WKJdWr5x1HkOQWnrBorOqJIdgNsHRg
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 39 - feiyu852
+- name: 🇩🇪 德国 (Germany) 29 - feiyu852
   server: 64.204.147.6
   port: 11371
   udp: true
@@ -341,8 +226,85 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 40 - feiyu852
-  server: 178.208.186.7
+- name: 🇩🇪 德国 (Germany) 30 - feiyu852
+  server: 64.204.147.141
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 31 - feiyu852
+  server: 82.153.62.153
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 32 - feiyu852
+  server: 158.173.140.208
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 33 - feiyu852
+  server: 64.204.147.132
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 34 - feiyu852
+  server: 64.204.147.197
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 35 - feiyu852
+  server: 82.153.62.142
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 36 - feiyu852
+  server: 185.176.204.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 37 - feiyu852
+  server: 64.204.147.115
   port: 52014
   udp: true
   type: vless
@@ -353,15 +315,41 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 41 - feiyu852
-  server: 82.153.62.108
-  port: 19999
+  client-fingerprint: random
+- name: 🇩🇪 德国 (Germany) 38 - feiyu852
+  server: 64.204.147.240
+  port: 11371
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 42 - feiyu852
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 39 - feiyu852
+  server: 82.153.62.187
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 40 - feiyu852
+  server: 82.153.62.105
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 41 - feiyu852
   server: 82.153.62.106
   port: 52014
   udp: true
@@ -374,8 +362,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 43 - feiyu852
-  server: 82.153.62.187
+- name: 🇩🇪 德国 (Germany) 42 - feiyu852
+  server: 82.153.62.69
   port: 11371
   udp: true
   type: vmess
@@ -385,9 +373,22 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 43 - feiyu852
+  server: 82.153.62.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 - name: 🇩🇪 德国 (Germany) 44 - feiyu852
-  server: 151.242.31.179
-  port: 1270
+  server: 82.153.62.6
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -397,73 +398,29 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇩🇪 德国 (Germany) 45 - feiyu852
-  server: 82.153.62.62
-  port: 1270
+  server: 178.208.186.7
+  port: 52014
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 - name: 🇩🇪 德国 (Germany) 46 - feiyu852
-  server: 82.153.62.105
-  port: 11371
+  server: 91.107.169.224
+  port: 80
   udp: true
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
   alterId: 0
   cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  network: httpupgrade
 - name: 🇩🇪 德国 (Germany) 47 - feiyu852
-  server: 193.108.119.87
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 48 - feiyu852
-  server: 158.173.140.208
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 49 - feiyu852
-  server: 151.242.31.53
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 50 - feiyu852
-  server: 217.216.242.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 51 - feiyu852
-  server: 64.204.147.178
+  server: 82.153.62.34
   port: 52014
   udp: true
   type: vless
@@ -475,8 +432,19 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇩🇪 德国 (Germany) 52 - feiyu852
-  server: 217.216.243.8
+- name: 🇩🇪 德国 (Germany) 48 - feiyu852
+  server: 64.204.147.150
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 49 - feiyu852
+  server: 193.108.119.87
   port: 1270
   udp: true
   type: vmess
@@ -486,98 +454,72 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 50 - feiyu852
+  server: 151.242.31.108
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 51 - feiyu852
+  server: 64.204.147.249
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 52 - feiyu852
+  server: 82.153.62.108
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 (Germany) 53 - feiyu852
-  server: 94.103.168.210
-  port: 2087
+  server: 95.177.109.37
+  port: 1270
   udp: true
-  type: vless
-  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: yutrtgb.localip.ir
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: chrome
 - name: 🇩🇪 德国 (Germany) 54 - feiyu852
-  server: 82.153.62.9
-  port: 19999
+  server: 151.242.31.69
+  port: 11371
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇩🇪 德国 (Germany) 55 - feiyu852
-  server: 158.173.140.209
-  port: 19999
+  server: 82.153.62.26
+  port: 1270
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇩🇪 德国 (Germany) 56 - feiyu852
-  server: 151.242.31.87
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 57 - feiyu852
-  server: 64.204.147.177
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 58 - feiyu852
-  server: 84.75.64.151
+  server: 108.133.99.62
   port: 443
   udp: true
-  type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: true
-  reality-opts:
-    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
-    short-id: 755b0495328ac861
-  servername: c3c488t.de27.hopnode.icu
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 59 - feiyu852
-  server: 64.204.147.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 60 - feiyu852
-  server: 64.204.147.141
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 61 - feiyu852
-  server: 64.204.147.132
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 62 - feiyu852
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: kmq6zlsEyoXAkqLs2SzKL71SljY2ZKNbdAs/th+y3io=
+- name: 🇩🇪 德国 (Germany) 57 - feiyu852
   server: 185.176.204.15
   port: 11371
   udp: true
@@ -588,7 +530,18 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 63 - feiyu852
+- name: 🇩🇪 德国 (Germany) 58 - feiyu852
+  server: 151.242.31.141
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 59 - feiyu852
   server: 217.216.246.7
   port: 52014
   udp: true
@@ -601,8 +554,49 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 60 - feiyu852
+  server: 64.204.147.78
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 61 - feiyu852
+  server: 217.217.222.230
+  port: 20003
+  udp: true
+  type: trojan
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: hk.catxstar.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 62 - feiyu852
+  server: 82.153.62.53
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 63 - feiyu852
+  server: 217.216.243.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇩🇪 德国 (Germany) 64 - feiyu852
-  server: 79.127.141.120
+  server: 151.242.31.179
   port: 1270
   udp: true
   type: vmess
@@ -613,7 +607,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇩🇪 德国 (Germany) 65 - feiyu852
-  server: 185.176.204.8
+  server: 82.153.62.62
   port: 1270
   udp: true
   type: vmess
@@ -624,8 +618,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇩🇪 德国 (Germany) 66 - feiyu852
-  server: 82.153.62.142
-  port: 11371
+  server: 151.242.31.53
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -635,6 +629,17 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇩🇪 德国 (Germany) 67 - feiyu852
+  server: 82.153.62.114
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 68 - feiyu852
   server: 95.177.109.36
   port: 1270
   udp: true
@@ -645,7 +650,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 68 - feiyu852
+- name: 🇩🇪 德国 (Germany) 69 - feiyu852
   server: 64.204.147.15
   port: 11371
   udp: true
@@ -656,16 +661,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 69 - feiyu852
-  server: 217.217.222.230
-  port: 20003
-  udp: true
-  type: trojan
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: hk.catxstar.com
-  skip-cert-verify: false
 - name: 🇩🇪 德国 (Germany) 70 - feiyu852
-  server: 82.153.62.8
+  server: 64.204.147.242
   port: 1270
   udp: true
   type: vmess
@@ -676,21 +673,15 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇩🇪 德国 (Germany) 71 - feiyu852
-  server: 91.98.98.152
-  port: 443
+  server: 64.204.147.180
+  port: 19999
   udp: true
-  type: vless
-  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
-    short-id: 158e0d07275f5969
-  servername: www.asus.com
-  client-fingerprint: chrome
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 (Germany) 72 - feiyu852
-  server: 95.177.109.37
-  port: 1270
+  server: 82.153.62.133
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -700,8 +691,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇩🇪 德国 (Germany) 73 - feiyu852
-  server: 82.153.62.6
-  port: 11371
+  server: 64.204.147.71
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -711,8 +702,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇩🇪 德国 (Germany) 74 - feiyu852
-  server: 82.153.62.69
-  port: 11371
+  server: 82.153.62.71
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -722,7 +713,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇩🇪 德国 (Germany) 75 - feiyu852
-  server: 64.204.147.42
+  server: 151.242.31.87
   port: 11371
   udp: true
   type: vmess
@@ -733,17 +724,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇩🇪 德国 (Germany) 76 - feiyu852
-  server: 94.103.168.62
-  port: 2087
-  udp: true
-  type: vless
-  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
-  tls: true
-  servername: r4rer3.iddns.ir
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 77 - feiyu852
-  server: 64.204.147.240
+  server: 64.204.147.177
   port: 11371
   udp: true
   type: vmess
@@ -753,8 +734,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 78 - feiyu852
-  server: 217.216.246.8
+- name: 🇩🇪 德国 (Germany) 77 - feiyu852
+  server: 82.153.62.80
   port: 1270
   udp: true
   type: vmess
@@ -764,8 +745,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 78 - feiyu852
+  server: 151.242.31.159
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇩🇪 德国 (Germany) 79 - feiyu852
-  server: 82.153.62.26
+  server: 193.108.117.61
   port: 1270
   udp: true
   type: vmess
@@ -776,6 +768,16 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇩🇪 德国 (Germany) 80 - feiyu852
+  server: 216.106.187.170
+  port: 443
+  udp: true
+  type: vless
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  tls: true
+  servername: kuruish.org
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 81 - feiyu852
   server: 82.153.62.89
   port: 1270
   udp: true
@@ -786,7 +788,29 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 81 - feiyu852
+- name: 🇩🇪 德国 (Germany) 82 - feiyu852
+  server: 82.153.62.178
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 83 - feiyu852
+  server: 64.204.147.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 84 - feiyu852
   server: 108.61.210.19
   port: 443
   udp: true
@@ -801,52 +825,21 @@ proxies:
     path: /Cpanel/api/logs/key=65se4fs85e556s5e5rf6se8r23se16e8fs5se4fsEFSEefffef
     headers:
       Host: s4.ir-learn.com
-- name: 🇩🇪 德国 (Germany) 82 - feiyu852
-  server: 82.153.62.71
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 83 - feiyu852
-  server: 82.153.62.178
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 84 - feiyu852
-  server: 82.153.62.133
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇩🇪 德国 (Germany) 85 - feiyu852
-  server: 151.242.31.134
-  port: 1270
+  server: 170.62.194.102
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  servername: anytype.io
+  client-fingerprint: firefox
 - name: 🇩🇪 德国 (Germany) 86 - feiyu852
-  server: 217.216.243.6
+  server: 217.216.242.6
   port: 11371
   udp: true
   type: vmess
@@ -857,27 +850,30 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇩🇪 德国 (Germany) 87 - feiyu852
-  server: 94.103.168.94
-  port: 2087
-  udp: true
-  type: vless
-  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
-  tls: true
-  servername: wdefrer.iddns.ir
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 88 - feiyu852
-  server: 91.107.169.224
-  port: 80
+  server: 79.127.141.110
+  port: 1270
   udp: true
   type: vmess
-  uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
-  network: httpupgrade
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 88 - feiyu852
+  server: 151.242.31.134
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇩🇪 德国 (Germany) 89 - feiyu852
-  server: 151.242.31.159
-  port: 11371
+  server: 82.153.62.8
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -887,17 +883,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇩🇪 德国 (Germany) 90 - feiyu852
-  server: 151.242.31.141
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 91 - feiyu852
   server: 64.204.147.44
   port: 1270
   udp: true
@@ -908,26 +893,20 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 92 - feiyu852
-  server: 64.204.147.54
-  port: 19999
+- name: 🇩🇪 德国 (Germany) 91 - feiyu852
+  server: 84.75.64.151
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 93 - feiyu852
-  server: 64.204.147.215
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 94 - feiyu852
-  server: 79.127.141.110
+  reality-opts:
+    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
+    short-id: 755b0495328ac861
+  servername: c3c488t.de27.hopnode.icu
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 92 - feiyu852
+  server: 64.204.147.7
   port: 52014
   udp: true
   type: vless
@@ -938,56 +917,30 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
+- name: 🇩🇪 德国 (Germany) 93 - feiyu852
+  server: 217.216.243.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 94 - feiyu852
+  server: 217.216.246.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇩🇪 德国 (Germany) 95 - feiyu852
-  server: 80.240.18.227
-  port: 10051
-  udp: true
-  type: vless
-  uuid: 711b6476-63fc-4f01-b4e0-d44e17d79383
-  tls: true
-  servername: o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev
-- name: 🇩🇪 德国 (Germany) 96 - feiyu852
-  server: 82.153.62.53
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 97 - feiyu852
-  server: 82.153.62.80
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 98 - feiyu852
-  server: 82.153.62.153
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 99 - feiyu852
   server: 188.114.97.6
   port: 2083
   udp: true
@@ -1002,72 +955,21 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 100 - feiyu852
-  server: 79.127.141.110
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 101 - feiyu852
-  server: 46.62.152.237
-  port: 8009
+- name: 🇩🇪 德国 (Germany) 96 - feiyu852
+  server: 91.98.98.152
+  port: 443
   udp: true
   type: vless
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
+  flow: xtls-rprx-vision
   tls: true
-  servername: hy.cksurge.ir
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 102 - feiyu852
-  server: 64.204.147.78
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 103 - feiyu852
-  server: 82.153.62.114
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 104 - feiyu852
-  server: 64.204.147.197
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 105 - feiyu852
-  server: 193.108.117.61
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 106 - feiyu852
-  server: 64.204.147.115
+  reality-opts:
+    public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
+    short-id: 158e0d07275f5969
+  servername: www.asus.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 97 - feiyu852
+  server: 64.204.147.151
   port: 52014
   udp: true
   type: vless
@@ -1079,9 +981,18 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇩🇪 德国 (Germany) 107 - feiyu852
-  server: 64.204.147.150
-  port: 11371
+- name: 🇩🇪 德国 (Germany) 98 - feiyu852
+  server: ov-germany1.09vpn.com
+  port: 80
+  udp: true
+  type: vless
+  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
+  network: ws
+  ws-opts:
+    path: /vless/
+- name: 🇩🇪 德国 (Germany) 99 - feiyu852
+  server: 79.127.141.120
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -1090,21 +1001,100 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 108 - feiyu852
-  server: 104.17.145.43
-  port: 8443
+- name: 🇩🇪 德国 (Germany) 100 - feiyu852
+  server: 46.62.152.237
+  port: 8009
   udp: true
   type: vless
-  uuid: 9955847f-fa71-4179-8123-1a30c275f51a
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
   tls: true
-  servername: uk.safebridge.ir
+  servername: hy.cksurge.ir
   skip-cert-verify: false
+  client-fingerprint: edge
+- name: 🇩🇪 德国 (Germany) 101 - feiyu852
+  server: 141.147.61.235
+  port: 26261
+  udp: true
+  type: vless
+  uuid: 0a66dfee-7f0c-4a19-b2de-ba632facc32e
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: w-7Zi8h9ZuTV9WKJdWr5x1HkOQWnrBorOqJIdgNsHRg
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 102 - feiyu852
+  server: 64.204.147.178
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
   client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: uk.safebridge.ir
+- name: 🇩🇪 德国 (Germany) 103 - feiyu852
+  server: 170.62.194.104
+  port: 443
+  udp: true
+  type: vless
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  servername: anytype.io
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 104 - feiyu852
+  server: 79.127.141.110
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇩🇪 德国 (Germany) 105 - feiyu852
+  server: 45.129.242.56
+  port: 443
+  udp: true
+  type: vless
+  uuid: ebdfaf99-41d8-4e48-8196-d54510ffb556
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY
+    short-id: abcdef
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 106 - feiyu852
+  server: wdefrer.iddns.ir
+  port: 2087
+  udp: true
+  type: vless
+  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
+  tls: true
+  servername: wdefrer.iddns.ir
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 107 - feiyu852
+  server: 94.103.168.210
+  port: 2087
+  udp: true
+  type: vless
+  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
+  tls: true
+  servername: yutrtgb.localip.ir
+  skip-cert-verify: false
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -1217,7 +1207,6 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 105 - feiyu852
   - 🇩🇪 德国 (Germany) 106 - feiyu852
   - 🇩🇪 德国 (Germany) 107 - feiyu852
-  - 🇩🇪 德国 (Germany) 108 - feiyu852
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -1330,6 +1319,5 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 105 - feiyu852
   - 🇩🇪 德国 (Germany) 106 - feiyu852
   - 🇩🇪 德国 (Germany) 107 - feiyu852
-  - 🇩🇪 德国 (Germany) 108 - feiyu852
 rules:
 - MATCH,PROXIES
