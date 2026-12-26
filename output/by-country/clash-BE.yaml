@@ -12,7 +12,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇪 比利时 (Belgium) 02 - feiyu852
-  server: 82.152.192.209
+  server: 82.152.192.225
   port: 1270
   udp: true
   type: vmess
@@ -23,8 +23,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 03 - feiyu852
-  server: 82.152.192.110
-  port: 1270
+  server: 82.152.192.64
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -45,28 +45,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 05 - feiyu852
-  server: 188.191.111.36
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 06 - feiyu852
-  server: 82.152.192.225
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 07 - feiyu852
   server: 82.152.192.21
   port: 11371
   udp: true
@@ -77,7 +55,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 08 - feiyu852
+- name: 🇧🇪 比利时 (Belgium) 06 - feiyu852
   server: 188.191.111.8
   port: 1270
   udp: true
@@ -88,9 +66,31 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 09 - feiyu852
-  server: 188.191.111.56
+- name: 🇧🇪 比利时 (Belgium) 07 - feiyu852
+  server: 188.191.111.36
   port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 08 - feiyu852
+  server: 82.152.192.161
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 09 - feiyu852
+  server: 82.152.192.38
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -111,8 +111,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 11 - feiyu852
-  server: 82.152.192.94
-  port: 1270
+  server: 188.191.111.26
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -122,17 +122,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 12 - feiyu852
-  server: 82.152.192.161
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 13 - feiyu852
   server: 82.152.192.223
   port: 11371
   udp: true
@@ -143,9 +132,20 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 13 - feiyu852
+  server: 82.152.192.209
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 14 - feiyu852
-  server: 82.152.192.64
-  port: 11371
+  server: 82.152.192.233
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -155,8 +155,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 15 - feiyu852
-  server: 188.191.111.26
-  port: 11371
+  server: 82.152.192.110
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -177,7 +177,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 17 - feiyu852
-  server: 82.152.192.38
+  server: 82.152.192.94
   port: 1270
   udp: true
   type: vmess
@@ -188,8 +188,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 18 - feiyu852
-  server: 82.152.192.233
-  port: 1270
+  server: 188.191.111.56
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
