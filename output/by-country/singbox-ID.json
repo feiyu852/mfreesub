@@ -14,8 +14,8 @@
     {
       "type": "vmess",
       "tag": "🇮🇩 印尼 (Indonesia) 02 - feiyu852",
-      "server": "87.229.48.6",
-      "server_port": 11371,
+      "server": "87.229.48.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -36,7 +36,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -57,7 +57,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -69,7 +69,7 @@
     {
       "type": "vmess",
       "tag": "🇮🇩 印尼 (Indonesia) 05 - feiyu852",
-      "server": "87.229.48.8",
+      "server": "87.229.48.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -77,6 +77,75 @@
         "enabled": true,
         "server_name": "xmfhlpy.com",
         "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇩 印尼 (Indonesia) 06 - feiyu852",
+      "server": "87.229.48.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇩 印尼 (Indonesia) 07 - feiyu852",
+      "server": "87.229.48.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇩 印尼 (Indonesia) 08 - feiyu852",
+      "server": "23.27.98.35",
+      "server_port": 443,
+      "uuid": "d50a4001-5263-4e79-be17-9a8e39aa2bcc",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "ins.burmy.xyz",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇩 印尼 (Indonesia) 09 - feiyu852",
+      "server": "104.19.34.37",
+      "server_port": 443,
+      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
+      "tls": {
+        "enabled": true,
+        "server_name": "xx.jimobenpao.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "xx.jimobenpao.com"
+        }
       }
     },
     {
@@ -88,7 +157,11 @@
         "🇮🇩 印尼 (Indonesia) 02 - feiyu852",
         "🇮🇩 印尼 (Indonesia) 03 - feiyu852",
         "🇮🇩 印尼 (Indonesia) 04 - feiyu852",
-        "🇮🇩 印尼 (Indonesia) 05 - feiyu852"
+        "🇮🇩 印尼 (Indonesia) 05 - feiyu852",
+        "🇮🇩 印尼 (Indonesia) 06 - feiyu852",
+        "🇮🇩 印尼 (Indonesia) 07 - feiyu852",
+        "🇮🇩 印尼 (Indonesia) 08 - feiyu852",
+        "🇮🇩 印尼 (Indonesia) 09 - feiyu852"
       ]
     },
     {
@@ -99,7 +172,11 @@
         "🇮🇩 印尼 (Indonesia) 02 - feiyu852",
         "🇮🇩 印尼 (Indonesia) 03 - feiyu852",
         "🇮🇩 印尼 (Indonesia) 04 - feiyu852",
-        "🇮🇩 印尼 (Indonesia) 05 - feiyu852"
+        "🇮🇩 印尼 (Indonesia) 05 - feiyu852",
+        "🇮🇩 印尼 (Indonesia) 06 - feiyu852",
+        "🇮🇩 印尼 (Indonesia) 07 - feiyu852",
+        "🇮🇩 印尼 (Indonesia) 08 - feiyu852",
+        "🇮🇩 印尼 (Indonesia) 09 - feiyu852"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
