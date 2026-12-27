@@ -5,14 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - feiyu852
-  server: 172.66.214.132
-  port: 443
+  server: 104.17.134.117
+  port: 2096
   udp: true
   type: vless
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   tls: true
   servername: xx.jimobenpao.com
   skip-cert-verify: false
+  client-fingerprint: edge
   network: ws
   ws-opts:
     path: /
