@@ -18,7 +18,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇹🇲 TM 02 - feiyu852
-  server: 212.60.154.8
+  server: 212.60.154.17
   port: 1270
   udp: true
   type: vmess
@@ -29,7 +29,18 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇲 TM 03 - feiyu852
-  server: 212.60.154.17
+  server: 212.60.154.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇲 TM 04 - feiyu852
+  server: 212.60.154.8
   port: 1270
   udp: true
   type: vmess
@@ -47,6 +58,7 @@ proxy-groups:
   - 🇹🇲 TM 01 - feiyu852
   - 🇹🇲 TM 02 - feiyu852
   - 🇹🇲 TM 03 - feiyu852
+  - 🇹🇲 TM 04 - feiyu852
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -55,5 +67,6 @@ proxy-groups:
   - 🇹🇲 TM 01 - feiyu852
   - 🇹🇲 TM 02 - feiyu852
   - 🇹🇲 TM 03 - feiyu852
+  - 🇹🇲 TM 04 - feiyu852
 rules:
 - MATCH,PROXIES
