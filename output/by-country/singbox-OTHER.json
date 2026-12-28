@@ -6,20 +6,55 @@
     {
       "type": "vless",
       "tag": "🌐 其他地区 (Other) 01 - feiyu852",
-      "server": "104.17.134.117",
-      "server_port": 2096,
+      "server": "104.16.231.132",
+      "server_port": 443,
+      "uuid": "73cb2e66-0fe3-463d-96b5-ddc2ffbb7050",
+      "tls": {
+        "enabled": true,
+        "server_name": "lay-prairie-corporation-lines.trycloudflare.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/AXiiovrXQp",
+        "headers": {
+          "Host": "lay-prairie-corporation-lines.trycloudflare.com"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🌐 其他地区 (Other) 02 - feiyu852",
+      "server": "104.17.187.57",
+      "server_port": 443,
       "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
       "tls": {
         "enabled": true,
         "server_name": "xx.jimobenpao.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "xx.jimobenpao.com"
         }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🌐 其他地区 (Other) 03 - feiyu852",
+      "server": "104.17.187.57",
+      "server_port": 443,
+      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
+      "tls": {
+        "enabled": true,
+        "server_name": "xx.jimobenpao.com",
+        "insecure": false
       },
       "transport": {
         "type": "ws",
@@ -34,14 +69,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 其他地区 (Other) 01 - feiyu852"
+        "🌐 其他地区 (Other) 01 - feiyu852",
+        "🌐 其他地区 (Other) 02 - feiyu852",
+        "🌐 其他地区 (Other) 03 - feiyu852"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 其他地区 (Other) 01 - feiyu852"
+        "🌐 其他地区 (Other) 01 - feiyu852",
+        "🌐 其他地区 (Other) 02 - feiyu852",
+        "🌐 其他地区 (Other) 03 - feiyu852"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
