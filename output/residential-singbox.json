@@ -4,15 +4,24 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 01 (家宽) - feiyu852",
-      "server": "126.25.69.241",
-      "server_port": 2082,
-      "uuid": "3b819471-cb38-41a8-ad11-81325bc16ee3",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/3b819471-cb38-41a8-ad11-81325bc16ee3-vm"
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 01 (家宽) - feiyu852",
+      "server": "157.173.18.91",
+      "server_port": 443,
+      "uuid": "7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "rheinmode.rtxownerez.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE",
+          "short_id": "569eb4ca6edbd45f"
+        }
       }
     },
     {
@@ -39,22 +48,15 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - feiyu852",
-      "server": "zhilegelian444.bpca2026.top",
-      "server_port": 443,
-      "password": "9efd3f19-c7cb-4fa9-8d66-0598043597dc",
-      "tls": {
-        "enabled": true,
-        "server_name": "zhilegelian444.bpca2026.top",
-        "insecure": true
-      },
+      "type": "vmess",
+      "tag": "🇯🇵 日本 (Japan) 04 (家宽) - feiyu852",
+      "server": "126.25.69.241",
+      "server_port": 2082,
+      "uuid": "3b819471-cb38-41a8-ad11-81325bc16ee3",
+      "security": "auto",
       "transport": {
         "type": "ws",
-        "path": "/images",
-        "headers": {
-          "Host": "zhilegelian444.bpca2026.top"
-        }
+        "path": "/3b819471-cb38-41a8-ad11-81325bc16ee3-vm"
       }
     },
     {
@@ -74,10 +76,10 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇯🇵 日本 (Japan) 01 (家宽) - feiyu852",
+        "🇩🇪 德国 (Germany) 01 (家宽) - feiyu852",
         "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - feiyu852",
         "🇻🇳 越南 (Vietnam) 03 (家宽) - feiyu852",
-        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - feiyu852",
+        "🇯🇵 日本 (Japan) 04 (家宽) - feiyu852",
         "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - feiyu852"
       ]
     },
@@ -85,10 +87,10 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇯🇵 日本 (Japan) 01 (家宽) - feiyu852",
+        "🇩🇪 德国 (Germany) 01 (家宽) - feiyu852",
         "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - feiyu852",
         "🇻🇳 越南 (Vietnam) 03 (家宽) - feiyu852",
-        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - feiyu852",
+        "🇯🇵 日本 (Japan) 04 (家宽) - feiyu852",
         "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - feiyu852"
       ],
       "url": "https://www.gstatic.com/generate_204"
