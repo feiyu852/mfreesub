@@ -4,8 +4,31 @@
   },
   "outbounds": [
     {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 01 (家宽) - feiyu852",
+      "server": "172.66.44.211",
+      "server_port": 2083,
+      "uuid": "d342d11e-d424-4583-b36e-524ab1f0afa4",
+      "tls": {
+        "enabled": true,
+        "server_name": "wk1.f1w.de5.net",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "wk1.f1w.de5.net"
+        }
+      }
+    },
+    {
       "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 01 (家宽) - feiyu852",
+      "tag": "🇯🇵 日本 (Japan) 02 (家宽) - feiyu852",
       "server": "126.25.69.241",
       "server_port": 2082,
       "uuid": "3b819471-cb38-41a8-ad11-81325bc16ee3",
@@ -16,24 +39,9 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - feiyu852",
-      "server": "103.225.22.54",
-      "server_port": 56780,
-      "uuid": "17e42a50-debe-461d-91ea-0fca3b99fb9f",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/17e42a50-debe-461d-91ea-0fca3b99fb9f-vm",
-        "headers": {
-          "Host": "www.bing.com"
-        }
-      }
-    },
-    {
       "type": "vless",
       "tag": "🇩🇪 德国 (Germany) 03 (家宽) - feiyu852",
-      "server": "157.173.16.220",
+      "server": "de2.lalibobi.online",
       "server_port": 443,
       "uuid": "7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa",
       "flow": "xtls-rprx-vision",
@@ -52,22 +60,63 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - feiyu852",
+      "server": "103.225.22.54",
+      "server_port": 56780,
+      "uuid": "17e42a50-debe-461d-91ea-0fca3b99fb9f",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/17e42a50-debe-461d-91ea-0fca3b99fb9f-vm",
+        "headers": {
+          "Host": "www.bing.com"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - feiyu852",
+      "server": "iikk.j7qe.47mb.a.rros.cc",
+      "server_port": 9444,
+      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
+      "tls": {
+        "enabled": true,
+        "server_name": "iikk.j7qe.47mb.a.rros.cc",
+        "insecure": true
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇻🇳 越南 (Vietnam) 06 (家宽) - feiyu852",
+      "server": "123.31.38.177",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇯🇵 日本 (Japan) 01 (家宽) - feiyu852",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - feiyu852",
-        "🇩🇪 德国 (Germany) 03 (家宽) - feiyu852"
+        "🇺🇸 美国 (United States) 01 (家宽) - feiyu852",
+        "🇯🇵 日本 (Japan) 02 (家宽) - feiyu852",
+        "🇩🇪 德国 (Germany) 03 (家宽) - feiyu852",
+        "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - feiyu852",
+        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - feiyu852",
+        "🇻🇳 越南 (Vietnam) 06 (家宽) - feiyu852"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇯🇵 日本 (Japan) 01 (家宽) - feiyu852",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - feiyu852",
-        "🇩🇪 德国 (Germany) 03 (家宽) - feiyu852"
+        "🇺🇸 美国 (United States) 01 (家宽) - feiyu852",
+        "🇯🇵 日本 (Japan) 02 (家宽) - feiyu852",
+        "🇩🇪 德国 (Germany) 03 (家宽) - feiyu852",
+        "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - feiyu852",
+        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - feiyu852",
+        "🇻🇳 越南 (Vietnam) 06 (家宽) - feiyu852"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -35,8 +35,8 @@
     {
       "type": "vmess",
       "tag": "🇲🇽 墨西哥 (Mexico) 03 - feiyu852",
-      "server": "151.242.20.15",
-      "server_port": 11371,
+      "server": "151.242.20.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -67,58 +67,6 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇲🇽 墨西哥 (Mexico) 05 - feiyu852",
-      "server": "151.242.20.24",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇲🇽 墨西哥 (Mexico) 06 - feiyu852",
-      "server": "151.242.20.33",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇲🇽 墨西哥 (Mexico) 07 - feiyu852",
-      "server": "151.242.20.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇲🇽 墨西哥 (Mexico) 08 - feiyu852",
-      "server": "151.242.20.26",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -126,11 +74,7 @@
         "🇲🇽 墨西哥 (Mexico) 01 - feiyu852",
         "🇲🇽 墨西哥 (Mexico) 02 - feiyu852",
         "🇲🇽 墨西哥 (Mexico) 03 - feiyu852",
-        "🇲🇽 墨西哥 (Mexico) 04 - feiyu852",
-        "🇲🇽 墨西哥 (Mexico) 05 - feiyu852",
-        "🇲🇽 墨西哥 (Mexico) 06 - feiyu852",
-        "🇲🇽 墨西哥 (Mexico) 07 - feiyu852",
-        "🇲🇽 墨西哥 (Mexico) 08 - feiyu852"
+        "🇲🇽 墨西哥 (Mexico) 04 - feiyu852"
       ]
     },
     {
@@ -140,11 +84,7 @@
         "🇲🇽 墨西哥 (Mexico) 01 - feiyu852",
         "🇲🇽 墨西哥 (Mexico) 02 - feiyu852",
         "🇲🇽 墨西哥 (Mexico) 03 - feiyu852",
-        "🇲🇽 墨西哥 (Mexico) 04 - feiyu852",
-        "🇲🇽 墨西哥 (Mexico) 05 - feiyu852",
-        "🇲🇽 墨西哥 (Mexico) 06 - feiyu852",
-        "🇲🇽 墨西哥 (Mexico) 07 - feiyu852",
-        "🇲🇽 墨西哥 (Mexico) 08 - feiyu852"
+        "🇲🇽 墨西哥 (Mexico) 04 - feiyu852"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
