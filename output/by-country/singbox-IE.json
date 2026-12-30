@@ -12,21 +12,8 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
-      "tag": "🇮🇪 爱尔兰 (Ireland) 02 - feiyu852",
-      "server": "151.245.149.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇮🇪 爱尔兰 (Ireland) 03 - feiyu852",
+      "tag": "🇮🇪 爱尔兰 (Ireland) 02 - feiyu852",
       "server": "149.33.28.231",
       "server_port": 443,
       "uuid": "c2b8afb8-4421-4dd6-acc4-4000d6a9378d",
@@ -46,6 +33,19 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇮🇪 爱尔兰 (Ireland) 03 - feiyu852",
+      "server": "151.245.149.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "vless",
       "tag": "🇮🇪 爱尔兰 (Ireland) 04 - feiyu852",
       "server": "63.33.112.153",
@@ -54,14 +54,7 @@
       "tls": {
         "enabled": true,
         "server_name": "aws95-03d6.ir-learn.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "insecure": false
       },
       "transport": {
         "type": "ws",
