@@ -6,6 +6,14 @@
     {
       "type": "shadowsocks",
       "tag": "🇲🇾 马来西亚 (Malaysia) 01 - feiyu852",
+      "server": "151.244.14.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 02 - feiyu852",
       "server": "152.233.3.33",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -13,21 +21,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 02 - feiyu852",
-      "server": "152.233.3.33",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
       "tag": "🇲🇾 马来西亚 (Malaysia) 03 - feiyu852",
-      "server": "151.244.14.8",
+      "server": "152.233.3.33",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -59,6 +54,32 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 05 - feiyu852",
+      "server": "151.244.14.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 06 - feiyu852",
+      "server": "151.244.14.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -66,7 +87,9 @@
         "🇲🇾 马来西亚 (Malaysia) 01 - feiyu852",
         "🇲🇾 马来西亚 (Malaysia) 02 - feiyu852",
         "🇲🇾 马来西亚 (Malaysia) 03 - feiyu852",
-        "🇲🇾 马来西亚 (Malaysia) 04 - feiyu852"
+        "🇲🇾 马来西亚 (Malaysia) 04 - feiyu852",
+        "🇲🇾 马来西亚 (Malaysia) 05 - feiyu852",
+        "🇲🇾 马来西亚 (Malaysia) 06 - feiyu852"
       ]
     },
     {
@@ -76,7 +99,9 @@
         "🇲🇾 马来西亚 (Malaysia) 01 - feiyu852",
         "🇲🇾 马来西亚 (Malaysia) 02 - feiyu852",
         "🇲🇾 马来西亚 (Malaysia) 03 - feiyu852",
-        "🇲🇾 马来西亚 (Malaysia) 04 - feiyu852"
+        "🇲🇾 马来西亚 (Malaysia) 04 - feiyu852",
+        "🇲🇾 马来西亚 (Malaysia) 05 - feiyu852",
+        "🇲🇾 马来西亚 (Malaysia) 06 - feiyu852"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
